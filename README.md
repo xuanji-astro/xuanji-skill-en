@@ -1,5 +1,7 @@
 # Xuanji Skill — English Edition
 
+[中文版 / Chinese edition →](https://github.com/xuanji-astro/xuanji-skill)
+
 **Give your AI assistant a structured way to read a chart.**
 
 With this skill, a compatible AI assistant can call the Xuanji API to calculate BaZi and Western astrology, discuss your Core Pattern (an MBTI type derived from your natal chart), Reborn Persona and Persona Buffs, compare two people's relationship dynamics, and generate offline English HTML/PDF reports.
