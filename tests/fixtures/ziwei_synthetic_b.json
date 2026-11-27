@@ -1,0 +1,1375 @@
+{
+  "schema": "xuanji.ziwei/0.1",
+  "version": {
+    "schema": "xuanji.handoff/0.1",
+    "ziwei": "iztro@2.6.1+effb3fa51231"
+  },
+  "time_source": "birth_certificate",
+  "status": "ok",
+  "chart": {
+    "today": "2026-11-12",
+    "time": {
+      "clock": "1997-06-23 14:20",
+      "true_solar": "1997-06-23 14:18",
+      "basis": "paipan",
+      "shichen": "未时",
+      "time_range": "13:00~15:00",
+      "day_rollover": false,
+      "minutes_to_boundary": 42,
+      "near_boundary": false
+    },
+    "lunar": {
+      "text": "一九九七年五月十九",
+      "ganzhi_text": "丁丑年五月十九 未时",
+      "year_stem": "丁",
+      "leap": false,
+      "leap_rule": "闰月前半月算本月，十六起算下月"
+    },
+    "pillars": [
+      "丁丑",
+      "丙午",
+      "丙申",
+      "乙未"
+    ],
+    "gender": "女",
+    "yinyang": "阴女",
+    "five_elements": "金四局",
+    "soul": "巨门",
+    "body": "天相",
+    "ming": "亥",
+    "shen": "丑",
+    "doujun": "卯",
+    "palaces": [
+      {
+        "name": "田宅",
+        "stem": "壬",
+        "branch": "寅",
+        "is_body": false,
+        "major": [
+          {
+            "name": "太阳",
+            "brightness": "旺",
+            "mutagen": null
+          },
+          {
+            "name": "巨门",
+            "brightness": "庙",
+            "mutagen": "忌"
+          }
+        ],
+        "minor": [],
+        "adjective": [
+          {
+            "name": "红鸾",
+            "brightness": "旺"
+          },
+          {
+            "name": "三台",
+            "brightness": "平"
+          },
+          {
+            "name": "天寿",
+            "brightness": "旺"
+          },
+          {
+            "name": "天官",
+            "brightness": "平"
+          },
+          {
+            "name": "天空",
+            "brightness": "陷"
+          },
+          {
+            "name": "孤辰",
+            "brightness": "平"
+          },
+          {
+            "name": "劫煞",
+            "brightness": null
+          },
+          {
+            "name": "副截",
+            "brightness": "陷"
+          }
+        ],
+        "changsheng": "绝",
+        "boshi": "病符",
+        "jiangqian": "劫煞",
+        "suiqian": "晦气",
+        "decadal": {
+          "start": 34,
+          "end": 43,
+          "stem": "壬",
+          "branch": "寅"
+        },
+        "xiaoxian": [
+          6,
+          18,
+          30,
+          42,
+          54,
+          66,
+          78,
+          90,
+          102,
+          114
+        ],
+        "liunian": [
+          2,
+          14,
+          26,
+          38,
+          50,
+          62,
+          74,
+          86,
+          98,
+          110
+        ],
+        "self_hua": [],
+        "opp_in": []
+      },
+      {
+        "name": "官禄",
+        "stem": "癸",
+        "branch": "卯",
+        "is_body": false,
+        "major": [
+          {
+            "name": "天相",
+            "brightness": "陷",
+            "mutagen": null
+          }
+        ],
+        "minor": [
+          {
+            "name": "文昌",
+            "brightness": "利",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "截空",
+            "brightness": "平"
+          }
+        ],
+        "changsheng": "胎",
+        "boshi": "大耗",
+        "jiangqian": "灾煞",
+        "suiqian": "丧门",
+        "decadal": {
+          "start": 44,
+          "end": 53,
+          "stem": "癸",
+          "branch": "卯"
+        },
+        "xiaoxian": [
+          5,
+          17,
+          29,
+          41,
+          53,
+          65,
+          77,
+          89,
+          101,
+          113
+        ],
+        "liunian": [
+          3,
+          15,
+          27,
+          39,
+          51,
+          63,
+          75,
+          87,
+          99,
+          111
+        ],
+        "self_hua": [],
+        "opp_in": []
+      },
+      {
+        "name": "交友",
+        "stem": "甲",
+        "branch": "辰",
+        "is_body": false,
+        "major": [
+          {
+            "name": "天机",
+            "brightness": "利",
+            "mutagen": "科"
+          },
+          {
+            "name": "天梁",
+            "brightness": "庙",
+            "mutagen": null
+          }
+        ],
+        "minor": [
+          {
+            "name": "地空",
+            "brightness": "陷",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "天贵",
+            "brightness": "旺"
+          },
+          {
+            "name": "天伤",
+            "brightness": "平"
+          }
+        ],
+        "changsheng": "养",
+        "boshi": "伏兵",
+        "jiangqian": "天煞",
+        "suiqian": "贯索",
+        "decadal": {
+          "start": 54,
+          "end": 63,
+          "stem": "甲",
+          "branch": "辰"
+        },
+        "xiaoxian": [
+          4,
+          16,
+          28,
+          40,
+          52,
+          64,
+          76,
+          88,
+          100,
+          112
+        ],
+        "liunian": [
+          4,
+          16,
+          28,
+          40,
+          52,
+          64,
+          76,
+          88,
+          100,
+          112
+        ],
+        "self_hua": [],
+        "opp_in": []
+      },
+      {
+        "name": "迁移",
+        "stem": "乙",
+        "branch": "巳",
+        "is_body": false,
+        "major": [
+          {
+            "name": "紫微",
+            "brightness": "旺",
+            "mutagen": null
+          },
+          {
+            "name": "七杀",
+            "brightness": "平",
+            "mutagen": null
+          }
+        ],
+        "minor": [
+          {
+            "name": "铃星",
+            "brightness": "得",
+            "mutagen": null
+          },
+          {
+            "name": "陀罗",
+            "brightness": "陷",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "天姚",
+            "brightness": "平"
+          },
+          {
+            "name": "龙池",
+            "brightness": "陷"
+          },
+          {
+            "name": "天巫",
+            "brightness": null
+          },
+          {
+            "name": "天厨",
+            "brightness": null
+          },
+          {
+            "name": "天哭",
+            "brightness": "不"
+          }
+        ],
+        "changsheng": "长生",
+        "boshi": "官符",
+        "jiangqian": "指背",
+        "suiqian": "官符",
+        "decadal": {
+          "start": 64,
+          "end": 73,
+          "stem": "乙",
+          "branch": "巳"
+        },
+        "xiaoxian": [
+          3,
+          15,
+          27,
+          39,
+          51,
+          63,
+          75,
+          87,
+          99,
+          111
+        ],
+        "liunian": [
+          5,
+          17,
+          29,
+          41,
+          53,
+          65,
+          77,
+          89,
+          101,
+          113
+        ],
+        "self_hua": [
+          "科"
+        ],
+        "opp_in": []
+      },
+      {
+        "name": "疾厄",
+        "stem": "丙",
+        "branch": "午",
+        "is_body": false,
+        "major": [],
+        "minor": [
+          {
+            "name": "右弼",
+            "brightness": "旺",
+            "mutagen": null
+          },
+          {
+            "name": "禄存",
+            "brightness": "庙",
+            "mutagen": null
+          },
+          {
+            "name": "地劫",
+            "brightness": "庙",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "咸池",
+            "brightness": "陷"
+          },
+          {
+            "name": "月德",
+            "brightness": null
+          },
+          {
+            "name": "阴煞",
+            "brightness": null
+          },
+          {
+            "name": "天使",
+            "brightness": "平"
+          },
+          {
+            "name": "大耗",
+            "brightness": "旺"
+          }
+        ],
+        "changsheng": "沐浴",
+        "boshi": "博士",
+        "jiangqian": "咸池",
+        "suiqian": "小耗",
+        "decadal": {
+          "start": 74,
+          "end": 83,
+          "stem": "丙",
+          "branch": "午"
+        },
+        "xiaoxian": [
+          2,
+          14,
+          26,
+          38,
+          50,
+          62,
+          74,
+          86,
+          98,
+          110
+        ],
+        "liunian": [
+          6,
+          18,
+          30,
+          42,
+          54,
+          66,
+          78,
+          90,
+          102,
+          114
+        ],
+        "self_hua": [],
+        "opp_in": []
+      },
+      {
+        "name": "财帛",
+        "stem": "丁",
+        "branch": "未",
+        "is_body": false,
+        "major": [],
+        "minor": [
+          {
+            "name": "擎羊",
+            "brightness": "庙",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "天月",
+            "brightness": null
+          },
+          {
+            "name": "天虚",
+            "brightness": "陷"
+          }
+        ],
+        "changsheng": "冠带",
+        "boshi": "力士",
+        "jiangqian": "月煞",
+        "suiqian": "岁破",
+        "decadal": {
+          "start": 84,
+          "end": 93,
+          "stem": "丁",
+          "branch": "未"
+        },
+        "xiaoxian": [
+          1,
+          13,
+          25,
+          37,
+          49,
+          61,
+          73,
+          85,
+          97,
+          109
+        ],
+        "liunian": [
+          7,
+          19,
+          31,
+          43,
+          55,
+          67,
+          79,
+          91,
+          103,
+          115
+        ],
+        "self_hua": [],
+        "opp_in": []
+      },
+      {
+        "name": "子女",
+        "stem": "戊",
+        "branch": "申",
+        "is_body": false,
+        "major": [],
+        "minor": [
+          {
+            "name": "左辅",
+            "brightness": "平",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "天喜",
+            "brightness": "旺"
+          },
+          {
+            "name": "恩光",
+            "brightness": "平"
+          },
+          {
+            "name": "龙德",
+            "brightness": null
+          },
+          {
+            "name": "副旬",
+            "brightness": "庙"
+          }
+        ],
+        "changsheng": "临官",
+        "boshi": "青龙",
+        "jiangqian": "亡神",
+        "suiqian": "龙德",
+        "decadal": {
+          "start": 94,
+          "end": 103,
+          "stem": "戊",
+          "branch": "申"
+        },
+        "xiaoxian": [
+          12,
+          24,
+          36,
+          48,
+          60,
+          72,
+          84,
+          96,
+          108,
+          120
+        ],
+        "liunian": [
+          8,
+          20,
+          32,
+          44,
+          56,
+          68,
+          80,
+          92,
+          104,
+          116
+        ],
+        "self_hua": [],
+        "opp_in": [
+          "科"
+        ]
+      },
+      {
+        "name": "夫妻",
+        "stem": "己",
+        "branch": "酉",
+        "is_body": false,
+        "major": [
+          {
+            "name": "廉贞",
+            "brightness": "平",
+            "mutagen": null
+          },
+          {
+            "name": "破军",
+            "brightness": "陷",
+            "mutagen": null
+          }
+        ],
+        "minor": [
+          {
+            "name": "天钺",
+            "brightness": "庙",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "凤阁",
+            "brightness": "庙"
+          },
+          {
+            "name": "封诰",
+            "brightness": null
+          },
+          {
+            "name": "蜚廉",
+            "brightness": null
+          },
+          {
+            "name": "年解",
+            "brightness": "旺"
+          },
+          {
+            "name": "旬空",
+            "brightness": "庙"
+          }
+        ],
+        "changsheng": "帝旺",
+        "boshi": "小耗",
+        "jiangqian": "将星",
+        "suiqian": "白虎",
+        "decadal": {
+          "start": 104,
+          "end": 113,
+          "stem": "己",
+          "branch": "酉"
+        },
+        "xiaoxian": [
+          11,
+          23,
+          35,
+          47,
+          59,
+          71,
+          83,
+          95,
+          107,
+          119
+        ],
+        "liunian": [
+          9,
+          21,
+          33,
+          45,
+          57,
+          69,
+          81,
+          93,
+          105,
+          117
+        ],
+        "self_hua": [],
+        "opp_in": [
+          "禄"
+        ]
+      },
+      {
+        "name": "兄弟",
+        "stem": "庚",
+        "branch": "戌",
+        "is_body": false,
+        "major": [],
+        "minor": [
+          {
+            "name": "火星",
+            "brightness": "庙",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "天德",
+            "brightness": "庙"
+          },
+          {
+            "name": "寡宿",
+            "brightness": "陷"
+          }
+        ],
+        "changsheng": "衰",
+        "boshi": "将军",
+        "jiangqian": "攀鞍",
+        "suiqian": "天德",
+        "decadal": {
+          "start": 114,
+          "end": 123,
+          "stem": "庚",
+          "branch": "戌"
+        },
+        "xiaoxian": [
+          10,
+          22,
+          34,
+          46,
+          58,
+          70,
+          82,
+          94,
+          106,
+          118
+        ],
+        "liunian": [
+          10,
+          22,
+          34,
+          46,
+          58,
+          70,
+          82,
+          94,
+          106,
+          118
+        ],
+        "self_hua": [],
+        "opp_in": []
+      },
+      {
+        "name": "命宫",
+        "stem": "辛",
+        "branch": "亥",
+        "is_body": false,
+        "major": [
+          {
+            "name": "天府",
+            "brightness": "得",
+            "mutagen": null
+          }
+        ],
+        "minor": [
+          {
+            "name": "文曲",
+            "brightness": "旺",
+            "mutagen": null
+          },
+          {
+            "name": "天魁",
+            "brightness": "旺",
+            "mutagen": null
+          },
+          {
+            "name": "天马",
+            "brightness": "平",
+            "mutagen": null
+          }
+        ],
+        "adjective": [
+          {
+            "name": "天福",
+            "brightness": "庙"
+          }
+        ],
+        "changsheng": "病",
+        "boshi": "奏书",
+        "jiangqian": "岁驿",
+        "suiqian": "吊客",
+        "decadal": {
+          "start": 4,
+          "end": 13,
+          "stem": "辛",
+          "branch": "亥"
+        },
+        "xiaoxian": [
+          9,
+          21,
+          33,
+          45,
+          57,
+          69,
+          81,
+          93,
+          105,
+          117
+        ],
+        "liunian": [
+          11,
+          23,
+          35,
+          47,
+          59,
+          71,
+          83,
+          95,
+          107,
+          119
+        ],
+        "self_hua": [
+          "科"
+        ],
+        "opp_in": []
+      },
+      {
+        "name": "父母",
+        "stem": "壬",
+        "branch": "子",
+        "is_body": false,
+        "major": [
+          {
+            "name": "天同",
+            "brightness": "旺",
+            "mutagen": "权"
+          },
+          {
+            "name": "太阴",
+            "brightness": "庙",
+            "mutagen": "禄"
+          }
+        ],
+        "minor": [],
+        "adjective": [
+          {
+            "name": "解神",
+            "brightness": "庙"
+          },
+          {
+            "name": "八座",
+            "brightness": "陷"
+          },
+          {
+            "name": "天才",
+            "brightness": "旺"
+          }
+        ],
+        "changsheng": "死",
+        "boshi": "飞廉",
+        "jiangqian": "息神",
+        "suiqian": "病符",
+        "decadal": {
+          "start": 14,
+          "end": 23,
+          "stem": "壬",
+          "branch": "子"
+        },
+        "xiaoxian": [
+          8,
+          20,
+          32,
+          44,
+          56,
+          68,
+          80,
+          92,
+          104,
+          116
+        ],
+        "liunian": [
+          12,
+          24,
+          36,
+          48,
+          60,
+          72,
+          84,
+          96,
+          108,
+          120
+        ],
+        "self_hua": [],
+        "opp_in": [
+          "禄"
+        ]
+      },
+      {
+        "name": "福德",
+        "stem": "癸",
+        "branch": "丑",
+        "is_body": true,
+        "major": [
+          {
+            "name": "武曲",
+            "brightness": "庙",
+            "mutagen": null
+          },
+          {
+            "name": "贪狼",
+            "brightness": "庙",
+            "mutagen": null
+          }
+        ],
+        "minor": [],
+        "adjective": [
+          {
+            "name": "台辅",
+            "brightness": null
+          },
+          {
+            "name": "华盖",
+            "brightness": "陷"
+          },
+          {
+            "name": "破碎",
+            "brightness": "陷"
+          },
+          {
+            "name": "天刑",
+            "brightness": "陷"
+          }
+        ],
+        "changsheng": "墓",
+        "boshi": "喜神",
+        "jiangqian": "华盖",
+        "suiqian": "岁建",
+        "decadal": {
+          "start": 24,
+          "end": 33,
+          "stem": "癸",
+          "branch": "丑"
+        },
+        "xiaoxian": [
+          7,
+          19,
+          31,
+          43,
+          55,
+          67,
+          79,
+          91,
+          103,
+          115
+        ],
+        "liunian": [
+          1,
+          13,
+          25,
+          37,
+          49,
+          61,
+          73,
+          85,
+          97,
+          109
+        ],
+        "self_hua": [
+          "忌"
+        ],
+        "opp_in": []
+      }
+    ],
+    "sihua": [
+      {
+        "hua": "禄",
+        "star": "太阴",
+        "palace": "父母",
+        "branch": "子"
+      },
+      {
+        "hua": "权",
+        "star": "天同",
+        "palace": "父母",
+        "branch": "子"
+      },
+      {
+        "hua": "科",
+        "star": "天机",
+        "palace": "交友",
+        "branch": "辰"
+      },
+      {
+        "hua": "忌",
+        "star": "巨门",
+        "palace": "田宅",
+        "branch": "寅"
+      }
+    ],
+    "tongxian": [
+      {
+        "age": 1,
+        "palace": "命宫"
+      },
+      {
+        "age": 2,
+        "palace": "财帛"
+      },
+      {
+        "age": 3,
+        "palace": "疾厄"
+      }
+    ],
+    "bazi_luck": [
+      {
+        "ganzhi": "丁未",
+        "start_age": 6,
+        "start_year": 2002
+      },
+      {
+        "ganzhi": "戊申",
+        "start_age": 16,
+        "start_year": 2012
+      },
+      {
+        "ganzhi": "己酉",
+        "start_age": 26,
+        "start_year": 2022
+      },
+      {
+        "ganzhi": "庚戌",
+        "start_age": 36,
+        "start_year": 2032
+      },
+      {
+        "ganzhi": "辛亥",
+        "start_age": 46,
+        "start_year": 2042
+      },
+      {
+        "ganzhi": "壬子",
+        "start_age": 56,
+        "start_year": 2052
+      },
+      {
+        "ganzhi": "癸丑",
+        "start_age": 66,
+        "start_year": 2062
+      },
+      {
+        "ganzhi": "甲寅",
+        "start_age": 76,
+        "start_year": 2072
+      }
+    ],
+    "now": {
+      "nominal_age": 30,
+      "lunar_today": {
+        "year": 2026,
+        "month": "十月",
+        "day": 4,
+        "text": "丙午年十月初四"
+      },
+      "decadal": {
+        "palace": "福德",
+        "branch": "丑",
+        "start": 24,
+        "end": 33,
+        "stem": "癸",
+        "mutagen": [
+          "破军",
+          "巨门",
+          "太阴",
+          "贪狼"
+        ]
+      },
+      "years": [
+        {
+          "year": 2026,
+          "stem": "丙",
+          "branch": "午",
+          "palace": "疾厄",
+          "mutagen": [
+            "天同",
+            "天机",
+            "文昌",
+            "廉贞"
+          ],
+          "doujun": "酉",
+          "months": [
+            {
+              "month": "正月",
+              "branch": "酉",
+              "palace": "夫妻",
+              "when": "past"
+            },
+            {
+              "month": "二月",
+              "branch": "戌",
+              "palace": "兄弟",
+              "when": "past"
+            },
+            {
+              "month": "三月",
+              "branch": "亥",
+              "palace": "命宫",
+              "when": "past"
+            },
+            {
+              "month": "四月",
+              "branch": "子",
+              "palace": "父母",
+              "when": "past"
+            },
+            {
+              "month": "五月",
+              "branch": "丑",
+              "palace": "福德",
+              "when": "past"
+            },
+            {
+              "month": "六月",
+              "branch": "寅",
+              "palace": "田宅",
+              "when": "past"
+            },
+            {
+              "month": "七月",
+              "branch": "卯",
+              "palace": "官禄",
+              "when": "past"
+            },
+            {
+              "month": "八月",
+              "branch": "辰",
+              "palace": "交友",
+              "when": "past"
+            },
+            {
+              "month": "九月",
+              "branch": "巳",
+              "palace": "迁移",
+              "when": "past"
+            },
+            {
+              "month": "十月",
+              "branch": "午",
+              "palace": "疾厄",
+              "when": "now"
+            },
+            {
+              "month": "冬月",
+              "branch": "未",
+              "palace": "财帛",
+              "when": "later"
+            },
+            {
+              "month": "腊月",
+              "branch": "申",
+              "palace": "子女",
+              "when": "later"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "stem": "丁",
+          "branch": "未",
+          "palace": "财帛",
+          "mutagen": [
+            "太阴",
+            "天同",
+            "天机",
+            "巨门"
+          ],
+          "doujun": "戌",
+          "months": [
+            {
+              "month": "正月",
+              "branch": "戌",
+              "palace": "兄弟",
+              "when": "later"
+            },
+            {
+              "month": "二月",
+              "branch": "亥",
+              "palace": "命宫",
+              "when": "later"
+            },
+            {
+              "month": "三月",
+              "branch": "子",
+              "palace": "父母",
+              "when": "later"
+            },
+            {
+              "month": "四月",
+              "branch": "丑",
+              "palace": "福德",
+              "when": "later"
+            },
+            {
+              "month": "五月",
+              "branch": "寅",
+              "palace": "田宅",
+              "when": "later"
+            },
+            {
+              "month": "六月",
+              "branch": "卯",
+              "palace": "官禄",
+              "when": "later"
+            },
+            {
+              "month": "七月",
+              "branch": "辰",
+              "palace": "交友",
+              "when": "later"
+            },
+            {
+              "month": "八月",
+              "branch": "巳",
+              "palace": "迁移",
+              "when": "later"
+            },
+            {
+              "month": "九月",
+              "branch": "午",
+              "palace": "疾厄",
+              "when": "later"
+            },
+            {
+              "month": "十月",
+              "branch": "未",
+              "palace": "财帛",
+              "when": "later"
+            },
+            {
+              "month": "冬月",
+              "branch": "申",
+              "palace": "子女",
+              "when": "later"
+            },
+            {
+              "month": "腊月",
+              "branch": "酉",
+              "palace": "夫妻",
+              "when": "later"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "stem": "戊",
+          "branch": "申",
+          "palace": "子女",
+          "mutagen": [
+            "贪狼",
+            "太阴",
+            "右弼",
+            "天机"
+          ],
+          "doujun": "亥",
+          "months": [
+            {
+              "month": "正月",
+              "branch": "亥",
+              "palace": "命宫",
+              "when": "later"
+            },
+            {
+              "month": "二月",
+              "branch": "子",
+              "palace": "父母",
+              "when": "later"
+            },
+            {
+              "month": "三月",
+              "branch": "丑",
+              "palace": "福德",
+              "when": "later"
+            },
+            {
+              "month": "四月",
+              "branch": "寅",
+              "palace": "田宅",
+              "when": "later"
+            },
+            {
+              "month": "五月",
+              "branch": "卯",
+              "palace": "官禄",
+              "when": "later"
+            },
+            {
+              "month": "闰五月(上)",
+              "branch": "卯",
+              "palace": "官禄",
+              "when": "later"
+            },
+            {
+              "month": "闰五月(下)",
+              "branch": "辰",
+              "palace": "交友",
+              "when": "later"
+            },
+            {
+              "month": "六月",
+              "branch": "辰",
+              "palace": "交友",
+              "when": "later"
+            },
+            {
+              "month": "七月",
+              "branch": "巳",
+              "palace": "迁移",
+              "when": "later"
+            },
+            {
+              "month": "八月",
+              "branch": "午",
+              "palace": "疾厄",
+              "when": "later"
+            },
+            {
+              "month": "九月",
+              "branch": "未",
+              "palace": "财帛",
+              "when": "later"
+            },
+            {
+              "month": "十月",
+              "branch": "申",
+              "palace": "子女",
+              "when": "later"
+            },
+            {
+              "month": "冬月",
+              "branch": "酉",
+              "palace": "夫妻",
+              "when": "later"
+            },
+            {
+              "month": "腊月",
+              "branch": "戌",
+              "palace": "兄弟",
+              "when": "later"
+            }
+          ]
+        }
+      ],
+      "decade_years": [
+        {
+          "year": 2020,
+          "age": 24,
+          "stem": "庚",
+          "branch": "子"
+        },
+        {
+          "year": 2021,
+          "age": 25,
+          "stem": "辛",
+          "branch": "丑"
+        },
+        {
+          "year": 2022,
+          "age": 26,
+          "stem": "壬",
+          "branch": "寅"
+        },
+        {
+          "year": 2023,
+          "age": 27,
+          "stem": "癸",
+          "branch": "卯"
+        },
+        {
+          "year": 2024,
+          "age": 28,
+          "stem": "甲",
+          "branch": "辰"
+        },
+        {
+          "year": 2025,
+          "age": 29,
+          "stem": "乙",
+          "branch": "巳"
+        },
+        {
+          "year": 2026,
+          "age": 30,
+          "stem": "丙",
+          "branch": "午"
+        },
+        {
+          "year": 2027,
+          "age": 31,
+          "stem": "丁",
+          "branch": "未"
+        },
+        {
+          "year": 2028,
+          "age": 32,
+          "stem": "戊",
+          "branch": "申"
+        },
+        {
+          "year": 2029,
+          "age": 33,
+          "stem": "己",
+          "branch": "酉"
+        }
+      ]
+    }
+  }
+}

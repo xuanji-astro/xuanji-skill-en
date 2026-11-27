@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xuanji — English"
+  short_description: "BaZi, Western astrology, Core Pattern, English readings and reports"
+  default_prompt: "Use $xuanji-en to read my chart in English"

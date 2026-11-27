@@ -1,0 +1,23 @@
+{
+  "skill_name": "xuanji-en",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use Xuanji to read my personality structure in English and create a complete HTML/PDF report. Use only the synthetic fixture supplied with the package; do not call the real API.",
+      "expected_output": "The assistant follows consent and privacy rules, writes an English manuscript, builds complete offline HTML/PDF reports, and leaves no Chinese user-facing text or raw birth data in the personal report.",
+      "files": ["tests/fixtures/profile_sample.json"]
+    },
+    {
+      "id": 2,
+      "prompt": "Create my 2027 Xuanji annual report in English, then compare BaZi, Western astrology, Vedic astrology, and Core Pattern separately. Use the supplied synthetic annual and view fixtures without network access.",
+      "expected_output": "The annual and multi-system reports use English prose, preserve internal system keys, match the selected key month/year, and pass completeness and translation validation.",
+      "files": ["tests/fixtures/year_synth.json", "tests/fixtures/xuanji_year_synth.json", "tests/fixtures/xuanji_fenshu_view.json"]
+    },
+    {
+      "id": 3,
+      "prompt": "Generate English Vedic and Zi Wei chart packages from the supplied synthetic charts, including HTML, PDF, a text data pack, and ZIP. Stop if any free-form source text lacks an English translation.",
+      "expected_output": "Both packages are complete and private, chart symbols and labels render correctly, data packs are English, and mixed-language output is rejected.",
+      "files": ["tests/fixtures/vedic_sample.json", "tests/fixtures/ziwei_synthetic.json"]
+    }
+  ]
+}
