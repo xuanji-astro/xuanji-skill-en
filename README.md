@@ -139,6 +139,10 @@ Current base version: 0.1.1, English edition 0.1.1-en.1.
 
 Xuanji website: https://xuanji-astro.com
 
+Introduction: Money and Stars: For Five Thousand Years, We Have Kept Two Ledgers https://x.com/athena7071/status/2128077295915028963
+
+Chinese edition: 《钱与星：五千年来，人一直在算两本账》 https://x.com/athena7071/status/2128076969656885313
+
 For the beta, feedback, or problems, the fastest route is the founder's WeChat — scan and note "GitHub" to join the beta group:
 
 <img src="docs/assets/qr-wechat.png" alt="Xuanji founder's WeChat QR code" width="180">
