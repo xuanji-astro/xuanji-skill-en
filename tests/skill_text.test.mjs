@@ -15,7 +15,7 @@ test('English skill identity, trigger description, and language contract are pre
   assert.match(skill,/TRANSLATION_MISSING/);
   assert.match(skill,/Core Pattern/);
   // Website button names stay in Chinese on purpose so users can find them on the Chinese-only site
-  const buttons=['「宝殿」','「我的档案」','「时辰校准」','「复制给AI」','「我的关系（缘分合盘）」'];
+  const buttons=['「宝殿」','「我的档案」','「时辰校准」','「复制给AI」','「我的关系（缘分合盘）」','玥神','司烬'];
   let stripped=skill;
   for(const b of buttons)stripped=stripped.split(b).join('');
   assert(!/[\p{Script=Han}]/u.test(stripped));
@@ -80,4 +80,15 @@ test('0.1.1 contracts: website calibration, overseas births, calibration periods
   assert.match(rect,/profile_cal\.json/);
   assert.match(rect,/no longer used/);
   assert.match(skill,/xuanji-astro\.com/);
+});
+
+test('character names use their English names, never pinyin: Yora, Belus, Zebul',async()=>{
+  const {readdir}=await import('node:fs/promises');const bad=[];
+  const walk=async(d)=>{for(const e of await readdir(resolve(root,d),{withFileTypes:true})){const p=d?d+'/'+e.name:e.name;
+    if(e.isDirectory()){if(!['.git','node_modules','tests'].includes(e.name))await walk(p);continue;}
+    if(/\.(md|mjs|js|json|html|txt)$/.test(e.name)&&/\b(?:Yue ?shen|Si ?jin|Ze ?bu ?er)\b/i.test(await read(p)))bad.push(p);}};
+  await walk('');assert.deepEqual(bad,[],'pinyin character names');
+  const readme=await read('README.md'),skill=await read('SKILL.md'),g=await read('reference/glossary.md');
+  for(const t of [readme,skill]){assert.match(t,/Yora/);assert.match(t,/Belus/);}
+  assert.match(g,/\| 玥神 \| Yora \|/);assert.match(g,/\| 司烬 \| Belus \|/);assert.match(g,/\| 泽布尔 \| Zebul \|/);
 });

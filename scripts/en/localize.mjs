@@ -303,14 +303,14 @@ Object.assign(ENGLISH_TERMS, {
   '活动类': 'Movable category', '北偏东': 'North by east', '东偏北': 'East by north', '正东方': 'Due east', '东偏南': 'East by south',
   '南偏东': 'South by east', '正南方': 'Due south', '南偏西': 'South by west', '西偏南': 'West by south', '正西方': 'Due west', '西偏北': 'West by north', '北偏西': 'North by west',
   '仅供参考，不承诺特定结果，不替代法律、投资、医疗等专业意见。': 'For reflection only. No outcome is guaranteed. This does not replace legal, investment, medical, or other professional advice.',
-  '存档、每天的运势、问玥神、缘分合盘、时辰校准，都在执天玄玑网站 xuanji-astro.com。': 'Profile archive, daily readings, asking Yueshen, fate compatibility, and birth-time calibration are all on the Xuanji website, xuanji-astro.com (currently in Chinese).',
+  '存档、每天的运势、问玥神、缘分合盘、时辰校准，都在执天玄玑网站 xuanji-astro.com。': 'Profile archive, daily readings, asking Yora, fate compatibility, and birth-time calibration are all on the Xuanji website, xuanji-astro.com (currently in Chinese).',
   '「宝殿」': '「宝殿」', '「我的档案」': '「我的档案」', '「时辰校准」': '「时辰校准」', '「复制给AI」': '「复制给AI」', '「我的关系（缘分合盘）」': '「我的关系（缘分合盘）」',
   '；橙色「换挡」是交大运前后一年，两套在同一块都有动静': '; orange "shift year" marks the year around a decade-cycle change, when both systems stir in the same area',
   '关键一步': 'Key step', '关键两步': 'Two key steps', '关键三步': 'Three key steps',
   '换挡年 · ': 'Shift year · ', '换挡': 'Shift', '认可': 'recognition',
   '事业认可： ': 'Career recognition: ', '「事业认可」说成考试升学；领域名本身不改': 'read "career recognition" as education and exams; the domain name itself stays unchanged',
   '闰月前半月算本月，十六起算下月': 'The first half of a leap month counts as that month; from the 16th onward it counts as the next month',
-  '执天玄玑 / Xuanji · 本地报告。存档、每天的运势、问玥神、缘分合盘、时辰校准，都在执天玄玑网站 xuanji-astro.com。仅作自我探索，不作为医学、法律、投资或人员选拔依据。': 'Xuanji local report. Profile archive, daily readings, asking Yueshen, fate compatibility, and birth-time calibration are all on the Xuanji website, xuanji-astro.com (currently in Chinese). For self-exploration only; not a basis for medical, legal, investment, or hiring decisions.'
+  '执天玄玑 / Xuanji · 本地报告。存档、每天的运势、问玥神、缘分合盘、时辰校准，都在执天玄玑网站 xuanji-astro.com。仅作自我探索，不作为医学、法律、投资或人员选拔依据。': 'Xuanji local report. Profile archive, daily readings, asking Yora, fate compatibility, and birth-time calibration are all on the Xuanji website, xuanji-astro.com (currently in Chinese). For self-exploration only; not a basis for medical, legal, investment, or hiring decisions.'
 });
 
 const ZW_NAMES = {

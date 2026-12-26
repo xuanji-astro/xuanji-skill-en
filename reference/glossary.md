@@ -7,6 +7,10 @@ Use this glossary in conversation, reports, data packs, documentation, and trans
 | Chinese | Preferred English | Notes |
 |---|---|---|
 | 执天玄玑 / 玄玑 | Xuanji | Brand name; no translation needed |
+| 玥神 | Yora | Character name; never pinyin |
+| 司烬 | Belus | Character name; never pinyin |
+| 泽布尔 | Zebul | Character name (the black cat); never pinyin |
+| 司情 | Siqing | Another form of Belus; keep this spelling so the two stay distinct |
 | 出厂底色 | Core Pattern | Never call it MBTI in user-facing prose |
 | 重生人格 | Reborn Persona | Keep both returned patterns unranked |
 | 人格 Buff | Persona Buff | Include the cognitive-function letters |

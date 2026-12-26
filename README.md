@@ -53,7 +53,7 @@ The skill keeps no account; everything stays on your computer. For long-term use
 
 - **Birth-time calibration (free)**: if your birth time is uncertain, narrow it down layer by layer until one segment sounds like you. Log in, open 「宝殿」(Palace) → 「我的档案」(My Profiles), create or open your profile, and select 「时辰校准」(Birth-time calibration) next to the birth time. Tell the skill the time you chose and it recalculates with it.
 - **Profiles**: one profile works across the whole site, and you can create profiles for family and friends.
-- **Daily readings, asking Yueshen and Sijin**: they answer with your chart and remember what you told them.
+- **Daily readings, asking Yora (玥神) and Belus (司烬)**: they answer with your chart and remember what you told them.
 - **Fate compatibility**: 「我的关系（缘分合盘）」(Relationships) inside the Palace — who is more invested, how they see you; the free tier already shows a good deal.
 - Also on the site: Tarot, the almanac, and the reading room.
 
@@ -129,10 +129,11 @@ The package's source-license scope is documented in `docs/license-scope.md`. API
 Terms of Service: https://xuanji-astro.com/terms  
 Privacy Policy: https://xuanji-astro.com/privacy
 
-Current base version: 0.1.1, English edition 0.1.1-en.1.
+Current base version: 0.1.1, English edition 0.1.1-en.2.
 
 ## Release notes
 
+- **0.1.1-en.2**: the two AI guides now go by their English names, **Yora** (玥神) and **Belus** (司烬), in the README, the conversation, and report footers. Nothing else changes.
 - **0.1.1-en.1**: catches up with Chinese 0.1.1. **Birth-time rectification moved to the website** — when the birth time sits on a Chinese-hour boundary, the skill points you to the website's free Birth-time calibration and recalculates with the time you choose; local event-based scoring is retired (it performed no better than guessing on 206 public figures with documented birth times). **Overseas births**: write `City, State/Province, Country` and enter the local clock time as-is; the server resolves the birth-place time zone including local daylight saving, and the skill confirms the recognized place with you. **Strength calibration** also accepts rough periods and turning years, and reports unsettled cases as "for now, based on the chart". **New: Vedic compatibility** — the Indian 36-point Milan for two people, with past-life karma and birth animals, scored locally in conversation. Report footers and the conversation now point to the website where useful; trading and speculation answers end with "Your call, your responsibility." **Translation layer rebuilt**: earlier builds could print character-by-character renderings such as "Yue De Gui person"; every interface string now has a reviewed English phrase, Zi Wei star names stay distinct from BaZi terms, and missing translations are listed so the AI can supply them. Request examples now use the API's real field and enum values (`gender`; Chinese `relation` and `theme` values with English meanings).
 
 ## Find us
