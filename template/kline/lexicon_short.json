@@ -1,0 +1,2162 @@
+{
+ "八字·十神·正官": {
+  "s1": {
+   "结": "Serious tasks from managers or elders",
+   "宜": "Follow the rules step by step",
+   "忌": ""
+  },
+  "s2": {
+   "结": "More agreements to sign and duties to set",
+   "宜": "Do your assigned work thoroughly",
+   "忌": ""
+  }
+ },
+ "八字·十神·七杀": {
+  "s1": {
+   "结": "Tough tasks and rivals showing up together",
+   "宜": "Tackle the most critical task first",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Heavy tasks under tight deadlines",
+   "宜": "Push through in one focused effort",
+   "忌": ""
+  }
+ },
+ "八字·十神·正财": {
+  "s1": {
+   "结": "Salary, reimbursements, or steady income coming up",
+   "宜": "Sort out your accounts clearly",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Focus on your main job and earnings",
+   "宜": "Double-check your daily budget",
+   "忌": ""
+  }
+ },
+ "八字·十神·偏财": {
+  "s1": {
+   "结": "More bonus news alongside higher gift costs",
+   "宜": "Discuss bonuses, side work, or partnerships",
+   "忌": "Overspending on treats and gifts"
+  },
+  "s2": {
+   "结": "Fast cash flow and frequent social exchanges",
+   "宜": "Speed up deals and cash turnover",
+   "忌": "Big spending before checking the accounts"
+  }
+ },
+ "八字·十神·伤官": {
+  "s1": {
+   "结": "Quick ideas, with a sharper tone",
+   "宜": "Turn your ideas into creative projects",
+   "忌": "Clashing head-on with higher-ups"
+  },
+  "s2": {
+   "结": "Urge to critique rules alongside fresh ideas",
+   "宜": "Channel your ideas into creative work",
+   "忌": "Confronting rules head-on"
+  }
+ },
+ "八字·十神·正印": {
+  "s1": {
+   "结": "Smooth paperwork and materials, with seniors to ask",
+   "宜": "Take exams, file paperwork, gather materials",
+   "忌": "Not asking seniors when you feel unsure"
+  },
+  "s2": {
+   "结": "Focused study sinks in, with supportive seniors",
+   "宜": "Read, study, and consult your seniors",
+   "忌": ""
+  }
+ },
+ "八字·十神·偏印": {
+  "s1": {
+   "结": "Niche skills and behind-the-scenes research appeal more",
+   "宜": "Explore niche skills quietly on your own",
+   "忌": "Wasting time in noisy crowds"
+  },
+  "s2": {
+   "结": "Sharp intuition, less small talk, deep offbeat ideas",
+   "宜": "Test your offbeat ideas more deeply",
+   "忌": "Rushing to follow trends"
+  }
+ },
+ "八字·十神·比肩": {
+  "s1": {
+   "结": "More peer contact and better teamwork results",
+   "宜": "Team up with peers on tasks",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Peers brainstorming together, needing clear upfront terms",
+   "宜": "Discuss cooperation with your peers",
+   "忌": "Leaving roles and profit shares unclear"
+  }
+ },
+ "八字·十神·劫财": {
+  "s1": {
+   "结": "More group gifts and unexpected bills",
+   "宜": "",
+   "忌": "Showing your whole hand in partnerships"
+  },
+  "s2": {
+   "结": "Noticeable rivalry and money slipping away",
+   "宜": "",
+   "忌": "Vouching for others on impulse"
+  }
+ },
+ "八字·冲年支": {
+  "s1": {
+   "结": "More hometown errands, elder matters, and trips",
+   "宜": "Visit home to handle family errands",
+   "忌": "Rigid outside plans with no buffer"
+  },
+  "s2": {
+   "结": "Unsettled elder matters and shifting outside plans",
+   "宜": "Head home to settle family affairs",
+   "忌": "Changing outside plans without checking first"
+  }
+ },
+ "八字·冲月支": {
+  "s1": {
+   "结": "Shifting work setup alongside family interruptions",
+   "宜": "",
+   "忌": "Skipping time for close family matters"
+  },
+  "s2": {
+   "结": "Disrupted work pace, handoffs, and family tasks",
+   "宜": "Make time for handoffs and team shifts",
+   "忌": "Overlooking close family matters"
+  }
+ },
+ "八字·冲日支": {
+  "s1": {
+   "结": "Small spats with close ones, disrupted routine",
+   "宜": "",
+   "忌": "Speaking too soon before cooling down"
+  },
+  "s2": {
+   "结": "Stubborn disagreements and a disrupted daily rhythm",
+   "宜": "Stick to your planned daily routine",
+   "忌": "Letting your schedule turn irregular"
+  }
+ },
+ "八字·合日支": {
+  "s1": {
+   "结": "Stronger rapport and smooth agreement with close ones",
+   "宜": "Talk things over with someone close",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Warm rapport and easy agreement on plans",
+   "宜": "Meet someone you care about to plan",
+   "忌": ""
+  }
+ },
+ "八字·合月支": {
+  "s1": {
+   "结": "Easy agreement with coworkers, clients, and collaborators",
+   "宜": "Revisit any delayed agreement now",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Synced work partnerships and smooth terms",
+   "宜": "Discuss terms to launch shared work",
+   "忌": ""
+  }
+ },
+ "八字·伏吟日柱": {
+  "s1": {
+   "结": "Old issues and past ties resurfacing",
+   "宜": "Try a new way to settle things",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Spinning in place with returning past matters",
+   "宜": "Handle old problems with a new method",
+   "忌": "Forcing through with the same old approach"
+  }
+ },
+ "八字·女命见官杀": {
+  "s1": {
+   "结": "Warm outreach and serious talks with close ones",
+   "宜": "Discuss real plans with someone close",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Livelier romance and future plans to settle",
+   "宜": "Discuss future plans with someone close",
+   "忌": ""
+  }
+ },
+ "八字·十神·食神": {
+  "s1": {
+   "结": "More meals with friends and standout creative work",
+   "宜": "Craft, write, and join shared meals",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Cravings for food and fun, great for crafting",
+   "宜": "Polish your work slowly and rest",
+   "忌": ""
+  }
+ },
+ "八字·男命见财星": {
+  "s1": {
+   "结": "Easy connection with someone you click with",
+   "宜": "Treat someone you care about to dinner",
+   "忌": ""
+  },
+  "s2": {
+   "结": "More romantic warmth and social spending",
+   "宜": "Invite someone out to meet",
+   "忌": ""
+  }
+ },
+ "紫微·流X命宫落本命命宫": {
+  "s1": {
+   "结": "Your energy returning fully to yourself",
+   "宜": "Refresh your look, habits, and daily pace",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Feeling in the lead, following your own mind",
+   "宜": "Follow what you truly want",
+   "忌": "Worrying too much about others' opinions"
+  }
+ },
+ "紫微·化禄入本命命宫": {
+  "s1": {
+   "结": "Open manner with pleasant surprises",
+   "宜": "Show up and seek chances",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Bright mood and fuller daily comforts",
+   "宜": "Take personal opportunities",
+   "忌": "Holding back too much"
+  }
+ },
+ "紫微·化权入本命命宫": {
+  "s1": {
+   "结": "Time to make the call",
+   "宜": "Step up and take charge",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strong urge to decide things yourself",
+   "宜": "Take the lead and push ahead",
+   "忌": ""
+  }
+ },
+ "紫微·化科入本命命宫": {
+  "s1": {
+   "结": "Reputation and poise stand out",
+   "宜": "Speak, share work, meet key people",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Helpful guidance from experienced mentors",
+   "宜": "Ask experienced mentors for advice",
+   "忌": "Forcing things on your own"
+  }
+ },
+ "紫微·化忌入本命命宫": {
+  "s1": {
+   "结": "Feeling conflicted inside and overthinking",
+   "宜": "",
+   "忌": "Rushing into major decisions"
+  },
+  "s2": {
+   "结": "A nagging sense of feeling stuck",
+   "宜": "Go for a walk outside",
+   "忌": ""
+  }
+ },
+ "紫微·化禄入本命兄弟": {
+  "s1": {
+   "结": "Good news from siblings or collaborators",
+   "宜": "Share meals and team up",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Close peers in good spirits",
+   "宜": "Help each other on small ventures",
+   "忌": ""
+  }
+ },
+ "紫微·化科入本命兄弟": {
+  "s1": {
+   "结": "Polite, respectful talks with peers",
+   "宜": "Ask a close peer for support",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Tact and warmth among your peers",
+   "宜": "Co-write plans and share small tasks",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命夫妻": {
+  "s1": {
+   "结": "Partner or collaborator wanting the final say",
+   "宜": "Yield on small matters",
+   "忌": "Clashing over who gets their way"
+  },
+  "s2": {
+   "结": "Strong opinions on both sides",
+   "宜": "Talk out disagreements openly",
+   "忌": "Bottling up quiet resentment"
+  }
+ },
+ "紫微·化科入本命夫妻": {
+  "s1": {
+   "结": "Poised outings with a partner",
+   "宜": "Leave room when you speak",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Meeting gentle, reliable partners",
+   "宜": "Show up together for serious talks",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命夫妻": {
+  "s1": {
+   "结": "Dwelling on words until feeling weighed down",
+   "宜": "Take a few days to cool off",
+   "忌": "Repeatedly pressing over partnership details"
+  },
+  "s2": {
+   "结": "Unspoken knots and small misunderstandings",
+   "宜": "Talk through unfinished thoughts slowly",
+   "忌": "Pushing too hard for answers"
+  }
+ },
+ "紫微·流X命宫落本命子女": {
+  "s1": {
+   "结": "Focus on projects, hobbies, or newcomers",
+   "宜": "Polish your work and mentor newcomers",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Craving fun and creative project time",
+   "宜": "Refine projects and look after juniors",
+   "忌": "Overlooking juniors or romantic sparks"
+  }
+ },
+ "紫微·化禄入本命子女": {
+  "s1": {
+   "结": "Well-liked work and joyful light romance",
+   "宜": "Go out for fun or romance",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strong inspiration and rewarding mentoring",
+   "宜": "Mentor juniors and celebrate good moments",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命子女": {
+  "s1": {
+   "结": "Worrying over project details or juniors",
+   "宜": "",
+   "忌": "Impulse spending on hobbies or fun"
+  },
+  "s2": {
+   "结": "Unfinished details and family worries",
+   "宜": "Revise your work step by step",
+   "忌": "Pushing through exhaustion"
+  }
+ },
+ "紫微·流X命宫落本命财帛": {
+  "s1": {
+   "结": "Sharp focus on earning and saving",
+   "宜": "Track your income and expenses",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Focus centered on wallet and bills",
+   "宜": "Check bills, negotiate pay, compare prices",
+   "忌": ""
+  }
+ },
+ "紫微·化禄入本命财帛": {
+  "s1": {
+   "结": "Roomier income channels and smoother rate talks",
+   "宜": "Negotiate rates, collect payments, or take orders",
+   "忌": ""
+  },
+  "s2": {
+   "结": "More budget room for picking nicer things",
+   "宜": "Open up more ways to earn",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命财帛": {
+  "s1": {
+   "结": "Bold with money, ready to ask higher rates",
+   "宜": "Put funds forward and agree on rates",
+   "忌": "Big spending without a backup plan"
+  },
+  "s2": {
+   "结": "Advancing funds upfront to grow your work",
+   "宜": "",
+   "忌": "Losing track of payment milestones"
+  }
+ },
+ "紫微·化科入本命财帛": {
+  "s1": {
+   "结": "Steadier pay from a trusted professional name",
+   "宜": "Organize your budget and bills clearly",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Steady small cash flow, clear money answers",
+   "宜": "Ask a specialist about money questions",
+   "忌": "Guessing on money decisions"
+  }
+ },
+ "紫微·化忌入本命财帛": {
+  "s1": {
+   "结": "Tight cash feelings and stalled incoming funds",
+   "宜": "",
+   "忌": "High-risk deals instead of holding cash"
+  },
+  "s2": {
+   "结": "Feeling uneasy over money matters",
+   "宜": "",
+   "忌": "Unchecked bills, loans, or return items"
+  }
+ },
+ "紫微·流X命宫落本命疾厄": {
+  "s1": {
+   "结": "Clear body signals when tired or thirsty",
+   "宜": "Look after your routine and meals",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Focus on how you feel and workspace",
+   "宜": "Make your daily workspace comfortable",
+   "忌": "Pushing through physical discomfort"
+  }
+ },
+ "紫微·化禄入本命疾厄": {
+  "s1": {
+   "结": "Good appetite, steady energy, and quick recovery",
+   "宜": "Soak your feet and eat well",
+   "忌": ""
+  },
+  "s2": {
+   "结": "A cooperative body and a relaxed mind",
+   "宜": "Do gentle movement to stretch out",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命子女": {
+  "s1": {
+   "结": "Hands-on drive with juniors and projects",
+   "宜": "Drive your creative projects hands-on",
+   "忌": "Micromanaging juniors until they feel pressured"
+  },
+  "s2": {
+   "结": "Strong urge to direct creative work",
+   "宜": "Set direction, then let go slightly",
+   "忌": ""
+  }
+ },
+ "紫微·化科入本命子女": {
+  "s1": {
+   "结": "Work and ideas praised by experts",
+   "宜": "Showcase the work you have built",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Patient guidance works well with juniors",
+   "宜": "Coach juniors in studies or talents",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命疾厄": {
+  "s1": {
+   "结": "Drained by small chores and feeling worn",
+   "宜": "Go to bed early",
+   "忌": "Pushing through tiredness or low appetite"
+  },
+  "s2": {
+   "结": "Bottled-up tension in body and mood",
+   "宜": "Take some pressure off yourself",
+   "忌": "Staying up late and stewing silently"
+  }
+ },
+ "紫微·流X命宫落本命迁移": {
+  "s1": {
+   "结": "Restless indoors, wanting a change of scenery",
+   "宜": "Travel for work, shop, or meet friends",
+   "忌": ""
+  },
+  "s2": {
+   "结": "More contact with people and places outside",
+   "宜": "Step outside and broaden your view",
+   "忌": "Staying cooped up indoors"
+  }
+ },
+ "紫微·化禄入本命迁移": {
+  "s1": {
+   "结": "Warm welcomes and ease when out",
+   "宜": "Pitch out-of-town work, travel, or attend events",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Open doors and broad goodwill outside",
+   "宜": "Get out and mingle more",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命迁移": {
+  "s1": {
+   "结": "Strong presence and leadership out in public",
+   "宜": "Take charge and break new ground",
+   "忌": "Speaking carelessly in unfamiliar settings"
+  },
+  "s2": {
+   "结": "More travel and competition outside",
+   "宜": "Make your own decisions",
+   "忌": "Leaving travel routes unplanned"
+  }
+ },
+ "紫微·化科入本命迁移": {
+  "s1": {
+   "结": "A fresh, likable presence when out",
+   "宜": "Give talks, travel, or meet clients",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Polite, easygoing people while out",
+   "宜": "Show up in a new setting",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命迁移": {
+  "s1": {
+   "结": "Traffic, schedule shifts, and unfamiliar routes",
+   "宜": "Leave extra buffer time for trips",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Low energy for dealing with strangers",
+   "宜": "",
+   "忌": "Crowds or unchecked IDs and tickets"
+  }
+ },
+ "紫微·流X命宫落本命交友": {
+  "s1": {
+   "结": "Focus on friends, coworkers, and clients",
+   "宜": "Organize group chats, meetups, and roles",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Social life and teamwork take priority",
+   "宜": "Trade favors and ask for backup",
+   "忌": ""
+  }
+ },
+ "紫微·化禄入本命交友": {
+  "s1": {
+   "结": "Good news from friends and clients",
+   "宜": "Share a meal and chat casually",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Warm circle and cooperative teammates",
+   "宜": "Share resources with your circle",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命交友": {
+  "s1": {
+   "结": "Opinionated coworkers and strong-minded friends",
+   "宜": "Listen closely when leading a team",
+   "忌": "Making all the calls alone"
+  },
+  "s2": {
+   "结": "Strong personalities in your social circle",
+   "宜": "Define clear roles before teaming up",
+   "忌": ""
+  }
+ },
+ "紫微·化科入本命交友": {
+  "s1": {
+   "结": "Good word travels fast in circles",
+   "宜": "Ask coworkers or longtime clients to vouch",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Thoughtful and dependable friends nearby",
+   "宜": "Ask trusted friends when feeling unsure",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命交友": {
+  "s1": {
+   "结": "Communication snags with teams or clients",
+   "宜": "",
+   "忌": "Lending money or co-signing for others"
+  },
+  "s2": {
+   "结": "Overthinking issues for friends or reports",
+   "宜": "",
+   "忌": "Taking the blame for someone else"
+  }
+ },
+ "紫微·流X命宫落本命官禄": {
+  "s1": {
+   "结": "Mind occupied with work or studies",
+   "宜": "",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Attention focused on main responsibilities",
+   "宜": "Sort out tasks and push deadlines",
+   "忌": ""
+  }
+ },
+ "紫微·化禄入本命官禄": {
+  "s1": {
+   "结": "Work feels deeply rewarding",
+   "宜": "Put in extra hours",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Clear feedback on work or studies",
+   "宜": "Take on new tasks",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命官禄": {
+  "s1": {
+   "结": "Likely to lead important tasks",
+   "宜": "Coordinate things and make calls",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Clear goals and high standards",
+   "宜": "Take the lead moving forward",
+   "忌": "Pushing coworkers too hard"
+  }
+ },
+ "紫微·化科入本命官禄": {
+  "s1": {
+   "结": "Your skills tend to stand out",
+   "宜": "Present plans or take interviews",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Structure and reputation matter most",
+   "宜": "Deliver results step by step",
+   "忌": "Chasing the spotlight"
+  }
+ },
+ "紫微·化忌入本命官禄": {
+  "s1": {
+   "结": "Expect revisions or sudden extra tasks",
+   "宜": "Get through the current hurdle first",
+   "忌": "Quitting or switching jobs rashly"
+  },
+  "s2": {
+   "结": "Progress worries and missed details",
+   "宜": "Double-check key files before sending",
+   "忌": ""
+  }
+ },
+ "紫微·流X命宫落本命田宅": {
+  "s1": {
+   "结": "Your focus keeps returning home",
+   "宜": "Tidy up or add appliances",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Home matters take center stage",
+   "宜": "Stay in your familiar space",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命田宅": {
+  "s1": {
+   "结": "Remodeling or resetting house rules",
+   "宜": "Meet each other halfway",
+   "忌": "Bickering at home"
+  },
+  "s2": {
+   "结": "Full of ideas at home",
+   "宜": "Check in before swapping furniture",
+   "忌": "Deciding household spending alone"
+  }
+ },
+ "紫微·化科入本命田宅": {
+  "s1": {
+   "结": "Neat home and gracious family visits",
+   "宜": "Look into housing options",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Quiet and orderly home life",
+   "宜": "Sort and file property papers",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命田宅": {
+  "s1": {
+   "结": "Minor home glitches and household stress",
+   "宜": "Hold off on property decisions",
+   "忌": "Rushing a property deal"
+  },
+  "s2": {
+   "结": "Home can feel a bit stuffy",
+   "宜": "Watch household repairs closely",
+   "忌": "Speaking sharply to family"
+  }
+ },
+ "紫微·流X命宫落本命福德": {
+  "s1": {
+   "结": "Caring more about your own joy",
+   "宜": "Spend time on favorite hobbies",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Inner comfort takes the lead",
+   "宜": "Plan things around your comfort",
+   "忌": "Shortchanging your own needs"
+  }
+ },
+ "紫微·化禄入本命福德": {
+  "s1": {
+   "结": "Open mood uplifted by small joys",
+   "宜": "Treat yourself to lift your mood",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Carefree mood and satisfying leisure",
+   "宜": "Give yourself a little treat",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命福德": {
+  "s1": {
+   "结": "Fast thoughts and idle overthinking",
+   "宜": "Channel energy into physical hobbies",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strong tastes and high standards",
+   "宜": "Choose by your own standards",
+   "忌": "Overthinking things in silence"
+  }
+ },
+ "紫微·化科入本命福德": {
+  "s1": {
+   "结": "A quiet steadiness inside you",
+   "宜": "Read, have tea, or visit galleries",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Rich inner life and calm perspective",
+   "宜": "Chat with a tasteful friend",
+   "忌": ""
+  }
+ },
+ "紫微·流X命宫落本命父母": {
+  "s1": {
+   "结": "More dealings with elders or officials",
+   "宜": "Handle signatures and stamps carefully",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Focus on elders and higher-ups",
+   "宜": "Follow rules and proper manners",
+   "忌": ""
+  }
+ },
+ "紫微·化禄入本命父母": {
+  "s1": {
+   "结": "Elders and bosses in good spirits",
+   "宜": "Ask for help when needed",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Practical help from elders and mentors",
+   "宜": "Listen to elders and mentors",
+   "忌": ""
+  }
+ },
+ "紫微·化科入本命父母": {
+  "s1": {
+   "结": "Contracts and reports pass smoothly",
+   "宜": "Handle ID and permit errands",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Warm impression on elders and bosses",
+   "宜": "Seek official endorsements or stamps",
+   "忌": ""
+  }
+ },
+ "紫微·化禄入本命田宅": {
+  "s1": {
+   "结": "Warm home mood and good news",
+   "宜": "Get useful home items or tidy corners",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Nourishing home life and happy family",
+   "宜": "Tend to your shop business",
+   "忌": ""
+  }
+ },
+ "紫微·化权入本命父母": {
+  "s1": {
+   "结": "Firm words and strict expectations",
+   "宜": "Ask what is expected first",
+   "忌": "Pushing back head-on"
+  },
+  "s2": {
+   "结": "Rules and reviews grow stricter",
+   "宜": "Prepare required papers to standard",
+   "忌": "Last-minute cramming"
+  }
+ },
+ "西洋·月亮过本命第1宫": {
+  "s1": {
+   "结": "Feelings show right on your face",
+   "宜": "Move at your own pace",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Sensitive to how others see you",
+   "宜": "Wear something comfortable today",
+   "忌": "Forcing yourself to please others"
+  }
+ },
+ "西洋·月亮过本命第2宫": {
+  "s1": {
+   "结": "In tune with spending and numbers",
+   "宜": "Sort out small loose bills",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Mindful of tangible things on hand",
+   "宜": "Eat well or check your balances",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第3宫": {
+  "s1": {
+   "结": "Lots of messages and quick errands",
+   "宜": "Meet friends to chat or write",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Restless mind, time flies quickly",
+   "宜": "Browse news, call, or visit neighbors",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第4宫": {
+  "s1": {
+   "结": "Craving home, skipping outside socializing",
+   "宜": "Head home early, tidy up, cook",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Thoughts of hometown and parents",
+   "宜": "Unwind quietly in a familiar home",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第5宫": {
+  "s1": {
+   "结": "A playful mood suddenly kicks in",
+   "宜": "Watch movies, meet someone, create",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Not in the mood for serious work",
+   "宜": "Play with pets, shop for trinkets",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第7宫": {
+  "s1": {
+   "结": "Not wanting to stay by yourself",
+   "宜": "Grab a meal and chat together",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Putting others' feelings first today",
+   "宜": "Talk deeply with a key collaborator",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第8宫": {
+  "s1": {
+   "结": "Deep thoughts, reading between the lines",
+   "宜": "Check shared expenses, reimbursements, and taxes",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Sensitive mood, skipping noisy gatherings",
+   "宜": "Sort out complicated accounts alone",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第9宫": {
+  "s1": {
+   "结": "Restless mind, drawn toward faraway places",
+   "宜": "Read, plan trips, message distant friends",
+   "忌": ""
+  },
+  "s2": {
+   "结": "A wider perspective opens up",
+   "宜": "Learn new things, shift your angle",
+   "忌": "Getting bogged down in petty details"
+  }
+ },
+ "西洋·月亮过本命第10宫": {
+  "s1": {
+   "结": "Extra visibility at work or publicly",
+   "宜": "Present key work or meet leaders",
+   "忌": ""
+  },
+  "s2": {
+   "结": "A rising sense of responsibility",
+   "宜": "Get important work into good shape",
+   "忌": "Forgetting to look after home"
+  }
+ },
+ "西洋·月亮过本命第11宫": {
+  "s1": {
+   "结": "Right at home in your circles",
+   "宜": "Join meetups, group chats, and hangouts",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Clicking easily with like-minded friends",
+   "宜": "Brainstorm fresh ideas with friends",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第12宫": {
+  "s1": {
+   "结": "Feeling sleepy and craving quiet",
+   "宜": "Skip extra plans, listen to music",
+   "忌": "Forced socializing or staying up late"
+  },
+  "s2": {
+   "结": "Sharp intuition with modest physical energy",
+   "宜": "Wrap up old tasks in quiet",
+   "忌": "Forcing yourself to socialize today"
+  }
+ },
+ "西洋·小限第1宫": {
+  "s1": {
+   "结": "The spotlight returns to your hands",
+   "宜": "Refresh look, set direction, mind health",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Personal energy tested yet resilient",
+   "宜": "Take the lead on restarting plans",
+   "忌": ""
+  }
+ },
+ "西洋·小限第2宫": {
+  "s1": {
+   "结": "Focus on earning, saving, and budgeting",
+   "宜": "Negotiate pay and trim extra spending",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Extra focus on resources and security",
+   "宜": "Turn skills into pay, track budgets",
+   "忌": ""
+  }
+ },
+ "紫微·化忌入本命父母": {
+  "s1": {
+   "结": "Extra paperwork trips and nagging elders",
+   "宜": "Listen first before responding",
+   "忌": "Snapping back on the spot"
+  },
+  "s2": {
+   "结": "Extra paperwork trips and nagging elders",
+   "宜": "Listen first before responding",
+   "忌": "Snapping back on the spot"
+  }
+ },
+ "西洋·小限第3宫": {
+  "s1": {
+   "结": "Busier travel, messaging, and steady study",
+   "宜": "Study for exams or practice writing",
+   "忌": "Packing short trips too tightly together"
+  },
+  "s2": {
+   "结": "Steady updates from relatives and classmates",
+   "宜": "Sharpen your speaking and writing skills",
+   "忌": ""
+  }
+ },
+ "西洋·小限第4宫": {
+  "s1": {
+   "结": "Focus returns to home and roots",
+   "宜": "Renovate, move, or spend family time",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Fewer outside errands, more home chores",
+   "宜": "Organize home and handle family matters",
+   "忌": ""
+  }
+ },
+ "西洋·小限第5宫": {
+  "s1": {
+   "结": "Creativity, romance, and expression stand out",
+   "宜": "Polish a project you care about",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Hobbies and creative work spark interaction",
+   "宜": "Nurture hobbies and build personal work",
+   "忌": ""
+  }
+ },
+ "西洋·小限第6宫": {
+  "s1": {
+   "结": "Daily chores take up much energy",
+   "宜": "Smooth workflows and adjust daily routines",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Plenty of errands and hands-on work",
+   "宜": "Keep steady routines and regular checkups",
+   "忌": "Packing your daily schedule too tightly"
+  }
+ },
+ "西洋·月亮柔和相位本命太阳": {
+  "s1": {
+   "结": "Aligned mood and thoughts, brisk progress",
+   "宜": "Send emails or talk things over",
+   "忌": "Speaking too rigidly with elders or bosses"
+  },
+  "s2": {
+   "结": "Steady energy and smooth conversations",
+   "宜": "Push stalled tasks forward",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命太阳": {
+  "s1": {
+   "结": "Bottled-up tension and pride clashes",
+   "宜": "",
+   "忌": "Clashing with elders or loved ones"
+  },
+  "s2": {
+   "结": "Tangled feelings and easy irritation",
+   "宜": "",
+   "忌": "Having serious talks right now"
+  }
+ },
+ "西洋·月亮柔和相位本命月亮": {
+  "s1": {
+   "结": "Quiet, comfortable mood",
+   "宜": "Chat with family, enjoy home cooking",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Steady emotions without fuss or worry",
+   "宜": "Stick to your usual daily routine",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命月亮": {
+  "s1": {
+   "结": "Irritable, sensitive, easily stung by small things",
+   "宜": "",
+   "忌": "Snapping back during household squabbles"
+  },
+  "s2": {
+   "结": "Mood swinging up and down",
+   "宜": "Find a quiet spot, sip warm water",
+   "忌": "Rushing to handle frustrating matters"
+  }
+ },
+ "西洋·月亮柔和相位本命水星": {
+  "s1": {
+   "结": "Clear mind and crisp expression",
+   "宜": "Send emails, write, or hold talks",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Smooth communication and clear thinking",
+   "宜": "Take notes and organize your thoughts",
+   "忌": ""
+  }
+ },
+ "西洋·小限第7宫": {
+  "s1": {
+   "结": "Partnerships and close ties take priority",
+   "宜": "Discuss partnerships or sign longer agreements",
+   "忌": "Trying to carry everything all alone"
+  },
+  "s2": {
+   "结": "Relationships and partnerships move front stage",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "西洋·小限第8宫": {
+  "s1": {
+   "结": "Trickier finances and deeper mindset shifts",
+   "宜": "Clear old bills and shared property",
+   "忌": "Unchecked terms on loans or payouts"
+  },
+  "s2": {
+   "结": "More complex money and close ties",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "西洋·小限第9宫": {
+  "s1": {
+   "结": "Wider horizons and fresh growth ideas",
+   "宜": "Study, handle visas, join new circles",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Stubborn old assumptions may give way",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "西洋·小限第10宫": {
+  "s1": {
+   "结": "Career and reputation under review",
+   "宜": "Step up and deliver real results",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Work performance in the spotlight",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "西洋·小限第11宫": {
+  "s1": {
+   "结": "Support from friends and wider circles",
+   "宜": "Join groups and pool resources",
+   "忌": ""
+  },
+  "s2": {
+   "结": "More group events and social gatherings",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "西洋·小限第12宫": {
+  "s1": {
+   "结": "Quiet strength built behind the scenes",
+   "宜": "Settle old matters and rest alone",
+   "忌": "Rushing into the spotlight"
+  },
+  "s2": {
+   "结": "No need for the spotlight",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命水星": {
+  "s1": {
+   "结": "Speaking before thinking things through",
+   "宜": "Read important replies over twice",
+   "忌": "Missing words or mishearing messages"
+  },
+  "s2": {
+   "结": "Fast talk leading to crossed wires",
+   "宜": "",
+   "忌": "Handling contracts or transfer numbers now"
+  }
+ },
+ "西洋·月亮柔和相位本命金星": {
+  "s1": {
+   "结": "Warm, pleasant mood that charms others",
+   "宜": "Share a meal, tea, or shop",
+   "忌": "Complimenting others"
+  },
+  "s2": {
+   "结": "Sweet rapport, easygoing attitude",
+   "宜": "Chat and browse favorite small items",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命金星": {
+  "s1": {
+   "结": "Comforting yourself with shopping or sweets",
+   "宜": "",
+   "忌": "Nitpicking when talking with people close to you"
+  },
+  "s2": {
+   "结": "Strong cravings and urge to spend",
+   "宜": "Pause three seconds before swiping your card",
+   "忌": "Magnifying small friction in your relationship"
+  }
+ },
+ "西洋·月亮柔和相位本命火星": {
+  "s1": {
+   "结": "Drive and momentum picking up fast",
+   "宜": "Finish chores you have put off",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Bold energy and quick hands",
+   "宜": "Work out and settle small tasks",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命火星": {
+  "s1": {
+   "结": "Short temper, slightly off-beat pace",
+   "宜": "",
+   "忌": "Racing others over a few seconds"
+  },
+  "s2": {
+   "结": "Thin patience, urge to rush others",
+   "宜": "Take a brisk walk to cool down",
+   "忌": ""
+  }
+ },
+ "西洋·月亮柔和相位本命木星": {
+  "s1": {
+   "结": "Open mood and willing helpers nearby",
+   "宜": "Discuss terms and accept help",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Good appetite and smooth momentum",
+   "宜": "Handle paperwork, ask help, eat well",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命木星": {
+  "s1": {
+   "结": "Temptation to overeat or overcommit",
+   "宜": "",
+   "忌": "Making bold promises beyond your capacity"
+  },
+  "s2": {
+   "结": "Appetite and ambition running too high",
+   "宜": "",
+   "忌": "Impulse carts and boasting too much"
+  }
+ },
+ "西洋·月亮柔和相位本命土星": {
+  "s1": {
+   "结": "Calm focus and steady patience",
+   "宜": "Finish reports, accounts, or tidying",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Grounded pace, following steady steps",
+   "宜": "Wrap up your pending duties",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命土星": {
+  "s1": {
+   "结": "Low energy and slow-moving tasks",
+   "宜": "Start with the simplest task",
+   "忌": "Pushing yourself too hard"
+  },
+  "s2": {
+   "结": "Heavy pressure holding you back",
+   "宜": "Care for your back and mood",
+   "忌": "Being too hard on yourself"
+  }
+ },
+ "西洋·月亮柔和相位本命上升": {
+  "s1": {
+   "结": "Refreshed vibe that draws warm responses",
+   "宜": "Meet clients, take photos, socialize",
+   "忌": ""
+  },
+  "s2": {
+   "结": "In good form, ready to greet others",
+   "宜": "Show up to warm up ties",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命上升": {
+  "s1": {
+   "结": "Preferring quiet time over polite smiles",
+   "宜": "Take some quiet time alone",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Drooping energy and tired expression",
+   "宜": "Give yourself room to breathe",
+   "忌": "Scheduling big meetings right now"
+  }
+ },
+ "西洋·月亮柔和相位本命天顶": {
+  "s1": {
+   "结": "Sharp work performance, easy praise",
+   "宜": "Speak in meetings, submit work",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Structured work earning steady approval",
+   "宜": "Report progress to bosses or elders",
+   "忌": ""
+  }
+ },
+ "西洋·月亮紧张相位本命天顶": {
+  "s1": {
+   "结": "Pulled between work pressure and home duties",
+   "宜": "",
+   "忌": "Losing your temper on the spot"
+  },
+  "s2": {
+   "结": "Heavy pressure, feeling watched at work",
+   "宜": "Deliver work to standard",
+   "忌": "Bringing work stress to the table"
+  }
+ },
+ "西洋·过境太阳柔和相位本命要点": {
+  "s1": {
+   "结": "Stronger presence and easy recognition",
+   "宜": "Speak in meetings and share proposals",
+   "忌": ""
+  },
+  "s2": {
+   "结": "High energy to showcase past groundwork",
+   "宜": "Show the groundwork you prepared",
+   "忌": "Hiding back in the corner"
+  }
+ },
+ "西洋·过境太阳紧张相位本命要点": {
+  "s1": {
+   "结": "Clashing with bosses, elders, or strong personalities",
+   "宜": "",
+   "忌": "Fighting just to win an argument"
+  },
+  "s2": {
+   "结": "Easily bruised pride right now",
+   "宜": "Take a breath when criticized",
+   "忌": "Finish your main work first"
+  }
+ },
+ "西洋·过境水星柔和相位本命要点": {
+  "s1": {
+   "结": "Sharp mind and clear, pleasant speech",
+   "宜": "Write reports, negotiate, learn new tools",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Easy to connect with people",
+   "宜": "Follow up on emails and contracts",
+   "忌": ""
+  }
+ },
+ "西洋·过境水星紧张相位本命要点": {
+  "s1": {
+   "结": "Messages and deliveries easily misdirected",
+   "宜": "Check the time before heading out",
+   "忌": "Rushing to sign anything"
+  },
+  "s2": {
+   "结": "Talks tending to go in circles",
+   "宜": "Confirm key plans in writing",
+   "忌": ""
+  }
+ },
+ "西洋·过境金星柔和相位本命要点": {
+  "s1": {
+   "结": "Sweetness in social ties and finances",
+   "宜": "Go on dates, discuss pay, browse",
+   "忌": ""
+  },
+  "s2": {
+   "结": "More kindness from people around you",
+   "宜": "Pick gifts, join gatherings, collect small dues",
+   "忌": ""
+  }
+ },
+ "西洋·过境火星柔和相位本命要点": {
+  "s1": {
+   "结": "Brimming with steady physical energy",
+   "宜": "Clear backlogs, tackle tough tasks, exercise",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Decisive action without dragging things out",
+   "宜": "Follow up and push tasks forward",
+   "忌": ""
+  }
+ },
+ "西洋·过境火星紧张相位本命要点": {
+  "s1": {
+   "结": "Irritation and impatience near the edge",
+   "宜": "",
+   "忌": "Sharp tools, cycling fast, and bickering"
+  },
+  "s2": {
+   "结": "Sudden rushes and prickly people",
+   "宜": "",
+   "忌": "Direct clashes and minor bumps"
+  }
+ },
+ "西洋·水星逆行": {
+  "s1": {
+   "结": "Hiccups in tech, travel, and talks",
+   "宜": "Back up files, revisit old projects",
+   "忌": "Old friends reaching out often"
+  },
+  "s2": {
+   "结": "Plans and schedules shifting suddenly",
+   "宜": "Leave early and read contracts carefully",
+   "忌": ""
+  }
+ },
+ "西洋·行星时·太阳": {
+  "s1": {
+   "结": "Steady, dignified presence that holds weight",
+   "宜": "Brief leaders, sign contracts, speak publicly",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strong footing for formal matters",
+   "宜": "Ask key people, make firm decisions",
+   "忌": ""
+  }
+ },
+ "西洋·行星时·月亮": {
+  "s1": {
+   "结": "Soft mood and easy emotional flow",
+   "宜": "Call home, cook, care for others",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Easy flow for everyday errands",
+   "宜": "Tidy up, get essentials, share warm words",
+   "忌": ""
+  }
+ },
+ "西洋·行星时·水星": {
+  "s1": {
+   "结": "Quick thoughts and fast thinking",
+   "宜": "Reply to emails, edit, study, ask",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Sharp focus for talks, math, messaging",
+   "宜": "Haggle over small everyday items",
+   "忌": ""
+  }
+ },
+ "西洋·行星时·木星": {
+  "s1": {
+   "结": "Warm, generous tone adding real goodwill",
+   "宜": "File paperwork, apply, discuss partnerships",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Good window to discuss help or pay",
+   "宜": "Map out your future plans",
+   "忌": "Being overly stingy or tightfisted"
+  }
+ },
+ "西洋·行星时·金星": {
+  "s1": {
+   "结": "Sweet, pleasant, and aesthetic mood",
+   "宜": "Go on dates, take photos, make peace",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Easygoing and comfortable atmosphere right now",
+   "宜": "Shop, trim hair, arrange your desk",
+   "忌": ""
+  }
+ },
+ "西洋·行星时·土星": {
+  "s1": {
+   "结": "Slower pace, solid and grounded work",
+   "宜": "Wrap up, archive, check for gaps",
+   "忌": "Rushing into brand new plans"
+  },
+  "s2": {
+   "结": "Calmly clearing old tasks and setting rules",
+   "宜": "Settle old tasks and set rules",
+   "忌": "Rushing to start something brand new"
+  }
+ },
+ "西洋·生日": {
+  "s1": {
+   "结": "Another birthday trip around the sun",
+   "宜": "Eat something warm, make a wish",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Your special day once a year",
+   "宜": "Treat yourself kindly today",
+   "忌": ""
+  }
+ },
+ "西洋·过境上升碰本命太阳": {
+  "s1": {
+   "结": "Easy to be remembered when speaking up",
+   "宜": "Speak up or greet people first",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strongest personal presence right now",
+   "宜": "Show off your best skill",
+   "忌": ""
+  }
+ },
+ "西洋·过境上升碰本命月亮": {
+  "s1": {
+   "结": "Feelings rising suddenly to the surface",
+   "宜": "Send a text or share feelings",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Sudden rush of tender emotion",
+   "宜": "Drink water or message someone close",
+   "忌": "Bottling up your feelings inside"
+  }
+ },
+ "西洋·过境上升碰本命水星": {
+  "s1": {
+   "结": "Your words flow easily right now",
+   "宜": "Send replies or share ideas",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Clear thinking and smooth expression",
+   "宜": "Call to clarify or write notes",
+   "忌": ""
+  }
+ },
+ "西洋·过境上升碰本命金星": {
+  "s1": {
+   "结": "Your smile feels especially welcoming now",
+   "宜": "Invite, compliment, or treat yourself",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Warm rapport comes easily now",
+   "宜": "Share photos or speak gently",
+   "忌": ""
+  }
+ },
+ "西洋·过境上升碰本命火星": {
+  "s1": {
+   "结": "Temper and hands jump ahead easily",
+   "宜": "Place orders or chop slowly",
+   "忌": "Snapping back or rushing your steps"
+  },
+  "s2": {
+   "结": "Impulsive feelings rise easily right now",
+   "宜": "Take a breath before deciding",
+   "忌": "Making snap calls or talking back"
+  }
+ },
+ "西洋·过境上升碰本命木星": {
+  "s1": {
+   "结": "You come across open and generous",
+   "宜": "Say hello or ask a favor",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Your presence sets a warm tone",
+   "宜": "Greet people, speak, or message",
+   "忌": ""
+  }
+ },
+ "西洋·过境上升碰本命土星": {
+  "s1": {
+   "结": "The mood turns noticeably serious",
+   "宜": "Let others finish speaking first",
+   "忌": "Making big promises on impulse"
+  },
+  "s2": {
+   "结": "Things may feel stiff or stuck",
+   "宜": "Double-check before making a decision",
+   "忌": "Rushing into action"
+  }
+ },
+ "印占·运的主星坐第1宫": {
+  "s1": {
+   "结": "Most matters come back to you",
+   "宜": "Exercise or set new goals",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Your own state shapes the path",
+   "宜": "Take good care of yourself first",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第2宫": {
+  "s1": {
+   "结": "More focus on savings and family",
+   "宜": "Adjust your speech and diet",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Daily finances and family need attention",
+   "宜": "Attend family gatherings or guard savings",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第3宫": {
+  "s1": {
+   "结": "Progress comes from movement and craft",
+   "宜": "Stay active or learn useful skills",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Thinking alone rarely moves things forward",
+   "宜": "Try new things or learn skills",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第4宫": {
+  "s1": {
+   "结": "Home and property take center stage",
+   "宜": "Settle and organize your home",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Home base matters take most focus",
+   "宜": "Renovate, move, or care for mom",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第5宫": {
+  "s1": {
+   "结": "More study, romance, and creative work",
+   "宜": "Polish projects or prepare for exams",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Creative sparks and romance both stir",
+   "宜": "Guide younger folks or deepen skills",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第6宫": {
+  "s1": {
+   "结": "Work chores and evaluations keep coming",
+   "宜": "Break problems down one by one",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Daily chores test your patience most",
+   "宜": "Sort out loans and debts",
+   "忌": "Pushing through small body signals"
+  }
+ },
+ "印占·运的主星坐第7宫": {
+  "s1": {
+   "结": "Partners, collaborations, and clients take focus",
+   "宜": "Discuss and decide things together",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Going solo rarely gets things done",
+   "宜": "Clarify roles with your collaborator",
+   "忌": "Working silently on your own"
+  }
+ },
+ "印占·运的主星坐第8宫": {
+  "s1": {
+   "结": "Unplanned changes and old accounts surface",
+   "宜": "Untangle issues step by step",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Old issues and accounts resurface easily",
+   "宜": "Clear out shaky old commitments",
+   "忌": "Clashing head-on with others"
+  }
+ },
+ "印占·运的主星坐第9宫": {
+  "s1": {
+   "结": "Mentors and study trips help most",
+   "宜": "Visit teachers and ask elders",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Helpful mentors and fresh ideas appear",
+   "宜": "Travel more and broaden your view",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第10宫": {
+  "s1": {
+   "结": "Chances to lead and deliver arrive",
+   "宜": "Earn results and trust steadily",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Bigger responsibilities can bring real results",
+   "宜": "Take key tasks and polish them",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第11宫": {
+  "s1": {
+   "结": "Earlier connections come in handy now",
+   "宜": "Reach out to old friends",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Growing circles bring openings through friends",
+   "宜": "Stay close to peers and friends",
+   "忌": ""
+  }
+ },
+ "印占·星宿九分·本宿": {
+  "s1": {
+   "结": "Dwelling too much on your flaws",
+   "宜": "Eat and work as usual",
+   "忌": "Being too hard on yourself"
+  },
+  "s2": {
+   "结": "Stubborn mood and inward-leaning thoughts",
+   "宜": "",
+   "忌": "Locking in major decisions today"
+  }
+ },
+ "印占·星宿九分·财宿": {
+  "s1": {
+   "结": "Resources and funds feel supportive today",
+   "宜": "Follow up on pay or orders",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Your effort brings tangible returns today",
+   "宜": "Handle important tasks early",
+   "忌": ""
+  }
+ },
+ "印占·星宿九分·难宿": {
+  "s1": {
+   "结": "Delays and schedule changes stack up",
+   "宜": "",
+   "忌": "Running late with no buffer"
+  },
+  "s2": {
+   "结": "Small hiccups are likely to appear",
+   "宜": "Sort things out patiently in order",
+   "忌": "Losing your temper quickly"
+  }
+ },
+ "印占·星宿九分·安宿": {
+  "s1": {
+   "结": "Calm skies, taking things step by step",
+   "宜": "Keep daily work moving steadily",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Steady pace and gentle interactions",
+   "宜": "Clear out piled-up routine chores",
+   "忌": ""
+  }
+ },
+ "印占·星宿九分·阻宿": {
+  "s1": {
+   "结": "Key people away, plans getting stuck",
+   "宜": "Try another angle or switch tasks",
+   "忌": "Pushing through by force"
+  },
+  "s2": {
+   "结": "New plans moving into a headwind",
+   "宜": "Fix and polish existing materials",
+   "忌": "Stubbornly forcing things"
+  }
+ },
+ "印占·星宿九分·成宿": {
+  "s1": {
+   "结": "Pending agreements ready to settle",
+   "宜": "Submit work and finalize agreements",
+   "忌": "Leaving tasks half-finished"
+  },
+  "s2": {
+   "结": "Smooth progress with clear results",
+   "宜": "Meet key people or start small",
+   "忌": ""
+  }
+ },
+ "印占·星宿九分·杀宿": {
+  "s1": {
+   "结": "Draining pace with heavy resistance",
+   "宜": "Stick to small daily chores",
+   "忌": "Signing contracts or moving house"
+  },
+  "s2": {
+   "结": "Low energy and a stubborn streak",
+   "宜": "Leave work early and rest",
+   "忌": "Major decisions or head-on clashes"
+  }
+ },
+ "印占·星宿九分·友宿": {
+  "s1": {
+   "结": "Help nearby when you hit a snag",
+   "宜": "Message friends or coworkers for help",
+   "忌": "Trying to shoulder everything alone"
+  },
+  "s2": {
+   "结": "Friends and contacts prove very helpful",
+   "宜": "Meet up, chat, and share introductions",
+   "忌": ""
+  }
+ },
+ "印占·星宿九分·挚友宿": {
+  "s1": {
+   "结": "Genuine help from a supportive senior",
+   "宜": "Talk openly about where you need help",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Thoughtful friends and someone backing you",
+   "宜": "",
+   "忌": ""
+  }
+ },
+ "印占·月亮在本命月亮起第8宫": {
+  "s1": {
+   "结": "Low focus, heavy mood, and overthinking",
+   "宜": "Go to bed early tonight",
+   "忌": "Rushing into major matters"
+  },
+  "s2": {
+   "结": "Low stamina and bottled-up feelings",
+   "宜": "Skip extra outings and unwind alone",
+   "忌": ""
+  }
+ },
+ "印占·运的主星坐第12宫": {
+  "s1": {
+   "结": "More travel spending and quiet solitude",
+   "宜": "Connect overseas or take a trip",
+   "忌": "Careless spending on big bills"
+  },
+  "s2": {
+   "结": "Money flows out; solitude feels appealing",
+   "宜": "Spend on learning or travel",
+   "忌": "Late nights and impulse spending"
+  }
+ },
+ "印占·月亮在本命月亮起第12宫": {
+  "s1": {
+   "结": "Preferring quiet time over big crowds",
+   "宜": "Listen to music, tidy up, rest early",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Low social battery and stray spending",
+   "宜": "Finish tasks already on hand quietly",
+   "忌": ""
+  }
+ },
+ "印占·月亮在本命月亮起第1宫": {
+  "s1": {
+   "结": "Full of energy and eager to try",
+   "宜": "Try out your ideas hands-on",
+   "忌": ""
+  },
+  "s2": {
+   "结": "High spirits and a crisp pace",
+   "宜": "Move forward at your own pace",
+   "忌": ""
+  }
+ },
+ "印占·月亮在本命月亮起第3宫": {
+  "s1": {
+   "结": "Bold, diligent, and energized for errands",
+   "宜": "Run errands and clear unread messages",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strong drive and smooth communication",
+   "宜": "Make overdue calls and finish drafts",
+   "忌": ""
+  }
+ },
+ "印占·月亮在本命月亮起第6宫": {
+  "s1": {
+   "结": "Steady under pressure, energized by challenges",
+   "宜": "Tackle chores and handle tough rivals",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Strong stamina and crisp follow-through",
+   "宜": "Clean up messes and clear bottlenecks",
+   "忌": ""
+  }
+ },
+ "印占·月亮在本命月亮起第10宫": {
+  "s1": {
+   "结": "Strong work focus and real satisfaction",
+   "宜": "Hold meetings, sprint, sync with supervisors",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Focused on priorities with clear order",
+   "宜": "Push your top work priorities forward",
+   "忌": ""
+  }
+ },
+ "印占·太阳走到月亮起吉位": {
+  "s1": {
+   "结": "More visibility at work and beyond",
+   "宜": "Deliver solid, steady work results",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Growing presence and steady confidence",
+   "宜": "Present your strongest proposal up front",
+   "忌": ""
+  }
+ },
+ "印占·火星走到月亮起吉位": {
+  "s1": {
+   "结": "Strong drive and steady nerve",
+   "宜": "Tackle hard problems and fitness goals",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Decisive action without dragging your feet",
+   "宜": "Compete and speed up project work",
+   "忌": ""
+  }
+ },
+ "印占·火星走到月亮起难位": {
+  "s1": {
+   "结": "Simmering temper; pause before you speak",
+   "宜": "",
+   "忌": "Small bumps and knocks"
+  },
+  "s2": {
+   "结": "Thin patience and impulsive reactions",
+   "宜": "",
+   "忌": "Stubborn arguments, snapping, or hard braking"
+  }
+ },
+ "印占·上升落月亮起第8宫": {
+  "s1": {
+   "结": "Brief mental fog and wandering focus",
+   "宜": "",
+   "忌": "Signing, transfers, or harsh words now"
+  },
+  "s2": {
+   "结": "Too many variables and scattered thoughts",
+   "宜": "",
+   "忌": "Agreeing quickly to major decisions"
+  }
+ },
+ "印占·月亮在本命月亮起第7宫": {
+  "s1": {
+   "结": "Lively energy for meeting people",
+   "宜": "Meet clients or gather with friends",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Easygoing company and smooth teamwork",
+   "宜": "Team up with collaborators on tasks",
+   "忌": ""
+  }
+ },
+ "印占·月亮在本命月亮起第11宫": {
+  "s1": {
+   "结": "High spirits and warm social rapport",
+   "宜": "Collaborate with friends, welcome small gains",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Good chance of getting desired results",
+   "宜": "Chat in groups and dine with friends",
+   "忌": ""
+  }
+ },
+ "印占·上升落月亮起第12宫": {
+  "s1": {
+   "结": "Good for finishing, not starting",
+   "宜": "File documents and settle bills",
+   "忌": "Launching new projects right now"
+  },
+  "s2": {
+   "结": "Good for finishing, not starting",
+   "宜": "Wrap up and organize your files",
+   "忌": "Starting projects or signing right now"
+  }
+ },
+ "印占·上升落月亮起1、5、9宫": {
+  "s1": {
+   "结": "Clean momentum right at this moment",
+   "宜": "Send key messages, sign, launch plans",
+   "忌": ""
+  },
+  "s2": {
+   "结": "A good moment to start fresh",
+   "宜": "Take the first step forward now",
+   "忌": ""
+  }
+ },
+ "八字·冲时支": {
+  "s1": {
+   "结": "Sudden hiccups with trainees or younger relatives",
+   "宜": "",
+   "忌": "Last-minute changes to wrap-up plans"
+  },
+  "s2": {
+   "结": "Project follow-up plans shifting unexpectedly",
+   "宜": "Watch details and junior staff progress",
+   "忌": ""
+  }
+ },
+ "紫微·流X命宫落本命兄弟": {
+  "s1": {
+   "结": "Focus on peers, relatives, and collaborators",
+   "宜": "",
+   "忌": "Overlooking your everyday spending"
+  },
+  "s2": {
+   "结": "Frequent contact with peers and teammates",
+   "宜": "Talk things over openly",
+   "忌": "Leaving shared accounts unclear"
+  }
+ },
+ "紫微·化权入本命兄弟": {
+  "s1": {
+   "结": "Peers taking the lead on projects",
+   "宜": "",
+   "忌": "Leaving decision-making roles undefined"
+  },
+  "s2": {
+   "结": "Strong-willed peers and teammates",
+   "宜": "Hold your boundaries when collaborating",
+   "忌": "Giving in all the time"
+  }
+ },
+ "紫微·化忌入本命兄弟": {
+  "s1": {
+   "结": "Friction with peers over small matters",
+   "宜": "",
+   "忌": "Lending money or binding shared finances"
+  },
+  "s2": {
+   "结": "Peer or teammate issues getting stuck",
+   "宜": "Handle stuck matters yourself",
+   "忌": "Running low on backup cash"
+  }
+ },
+ "紫微·流X命宫落本命夫妻": {
+  "s1": {
+   "结": "Focus on romance and key relationships",
+   "宜": "Meet for talks or align partnerships",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Mind on loved ones or partners",
+   "宜": "Chat with someone you care about",
+   "忌": "Staying buried only in solo work"
+  }
+ },
+ "紫微·化禄入本命夫妻": {
+  "s1": {
+   "结": "Warm mood in love and partnerships",
+   "宜": "Share a meal or movie together",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Little friction with people close to you",
+   "宜": "Give a small gift to someone special",
+   "忌": "Hesitating too long"
+  }
+ },
+ "紫微·化权入本命疾厄": {
+  "s1": {
+   "结": "Strong drive and grit in your work",
+   "宜": "",
+   "忌": "Wearing yourself out without noticing"
+  },
+  "s2": {
+   "结": "Rising temper alongside surging energy",
+   "宜": "",
+   "忌": "Sudden workout spikes or quick anger"
+  }
+ },
+ "紫微·化科入本命疾厄": {
+  "s1": {
+   "结": "A good stretch for caring for yourself",
+   "宜": "Book a checkup and keep regular hours",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Balanced habits for looking after yourself",
+   "宜": "Eat light meals and keep regular hours",
+   "忌": ""
+  }
+ },
+ "西洋·月亮过本命第6宫": {
+  "s1": {
+   "结": "Time to clear out small chores",
+   "宜": "Clear lingering chores one by one",
+   "忌": "Watch stomach, hydration, and late nights"
+  },
+  "s2": {
+   "结": "Extra picky about details and neatness",
+   "宜": "Tidy your desk and routine reports",
+   "忌": "Eating overly greasy or heavy meals"
+  }
+ },
+ "西洋·过境金星紧张相位本命要点": {
+  "s1": {
+   "结": "Impulse spending on unneeded things",
+   "宜": "",
+   "忌": "Squabbling over who gives more"
+  },
+  "s2": {
+   "结": "Tempting sweets and pretty things",
+   "宜": "Praise the people close to you",
+   "忌": "Overspending or nitpicking loved ones"
+  }
+ },
+ "紫微·化忌入本命福德": {
+  "s1": {
+   "结": "Restless nights and lingering worries",
+   "宜": "Scroll less and go to bed early",
+   "忌": ""
+  },
+  "s2": {
+   "结": "Mental drain from looping small worries",
+   "宜": "Step outside for some sunshine",
+   "忌": ""
+  }
+ },
+ "西洋·行星时·火星": {
+  "s1": {
+   "结": "Strong drive and heat right now",
+   "宜": "Go running or move heavy items",
+   "忌": "Picking petty arguments with others"
+  },
+  "s2": {
+   "结": "High drive and momentum right now",
+   "宜": "Tackle hard tasks and physical work",
+   "忌": "Speaking up before cooling down"
+  }
+ }
+}

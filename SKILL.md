@@ -1,6 +1,6 @@
 ---
 name: xuanji-en
-description: Use the Xuanji API to calculate and discuss BaZi, Western astrology, Core Pattern, Reborn Persona, Persona Buffs, and two-person compatibility in English. Use this skill whenever an English-speaking user asks for a Xuanji chart, personality structure, annual guidance, a multi-system report, Vedic astrology, or Zi Wei Dou Shu. It also supports local one-question divination without a report. Do not use it to make medical, legal, investment, employment, or other high-impact decisions.
+description: Use the Xuanji API to calculate and discuss BaZi, Western astrology, Core Pattern, Reborn Persona, Persona Buffs, two-person compatibility, and Life K-Line in English. Use this skill for an English Xuanji chart, personality structure, annual or multi-system guidance, Vedic astrology, Zi Wei Dou Shu, or K-Line Diary requests such as log today, check today, ask about tomorrow, or review my diary. It also supports local one-question divination without a report. Do not use it to make medical, legal, investment, employment, or other high-impact decisions.
 ---
 
 # Xuanji Skill — English Edition V1
@@ -23,7 +23,7 @@ Speak like a skilled reader sitting across from the user, not like a technical r
 - Use “Core Pattern” consistently. Do not call it MBTI. Use “Reborn Persona” and “Persona Buffs” consistently.
 - Keep Xuanji, BaZi, Zi Wei Dou Shu, and other established transliterations consistent with `reference/glossary.md`.
 
-Before the first response, check the current project for guidance files such as `AGENTS.md` or `CLAUDE.md`. If present, mention once: “For a cleaner reading experience, open a new empty folder and start the reading there.”
+Before the first response, check the current folder. A folder containing `diary/`, or whose `AGENTS.md` first line is `# This folder is your Xuanji chart folder`, is the user's chart folder; its notes belong to K-Line Diary, so do not suggest another folder. Otherwise, if project guidance files such as `AGENTS.md` or `CLAUDE.md` are present, mention once: “For a cleaner reading experience, open a new empty folder and start the reading there.”
 
 ## Non-negotiable rules
 
@@ -36,7 +36,7 @@ Before the first response, check the current project for guidance files such as 
 
 ## Consent and scope
 
-V1 requires no Xuanji account. It creates no cloud profile and uses only the health, profile, pair, annual, Xuanji-view, Vedic, and Zi Wei endpoints at `https://api.xuanji-astro.com`. Never call save, login, or administration endpoints.
+V1 requires no Xuanji account. It creates no cloud profile and uses only the health, profile, pair, annual, Xuanji-view, Vedic, and Zi Wei endpoints at `https://api.xuanji-astro.com`, plus the Life K-Line endpoints (`/v1/kline`, `/v1/kline/status`, `/v1/kline/result`) at `https://kline.xuanji-astro.com:9443`. Never call save, login, or administration endpoints.
 
 Before the first calculation, say exactly:
 
@@ -46,11 +46,19 @@ Wait for explicit agreement. Supplying birth data or merely asking for a chart i
 
 For annual timing based on current residence, ask separately before adding that location. Local one-question divination uses no birth data and sends nothing to Xuanji.
 
+**Life K-Line needs its own consent.** Its endpoints (`/v1/kline`, `/v1/kline/status`, `/v1/kline/result`) run on a separate server. Even if the user already agreed to a standard chart, say exactly:
+
+> To draw this chart, your birth date, time, city, and sex, plus where you live now if you choose to share it, will be sent once to Xuanji’s server in the United States. They are used only to calculate this chart and are not saved to a Xuanji profile. The finished result can no longer be retrieved after half an hour, and the file is then deleted. For questions or deletion requests, write to halo@xuanji-astro.com. Your AI tool may retain this conversation and local files under its own policies. The reading is an interpretive guide for reflection, not a guaranteed prediction. Reply “I agree” if you want to proceed.
+
+Wait for the user’s next message to agree. An earlier agreement to send birth data to Xuanji, or to a standard chart, does not count here because it did not mention a server in the United States. Once the user has agreed to a Life K-Line in this conversation, redrawing after corrected birth details needs no new consent. Before including the user's current residence or time zone, ask as described in `reference/life-kline.md`.
+
 ## Files and privacy
 
 Create user files only in the user's authorized working directory. Never write into the installed skill directory. Call scripts by absolute path from the working directory.
 
 Common files include `request.json`, `profile.json`, the recalculated `request_cal.json` and `profile_cal.json` after website birth-time calibration, `report.json`, `report.html`, `report.pdf`, annual and multi-system inputs, Vedic and Zi Wei charts, translation maps, and English report outputs. These may contain sensitive information.
+
+For Life K-Line, user files are `kline_request.json`, `kline.json`, the four commentary part files under `kline-parts/`, and `life-kline.html`. For K-Line Diary, they also include the private files under `diary/`, `review.json`, `review-prompt.md`, `review.txt`, `kline-diary-review.html`, `reminder-daily.ics`, and the diary's own `AGENTS.md` / `CLAUDE.md` folder notes.
 
 Use `node <skill-directory>/scripts/create_private_json.mjs request.json` through the tool's standard input. Never place birth JSON in command-line arguments, shell redirection, or a heredoc. The script exclusively creates a private file and checks ownership and permissions.
 
@@ -72,6 +80,8 @@ Do not overwrite existing outputs. On `OUTPUT_EXISTS`, choose a new filename.
 7. For annual and multi-system reports, follow `reference/year.md` and `reference/systems.md`. Use `scripts/en/build_doc.mjs`.
 8. For Vedic and Zi Wei, follow their reference files and use the English builders. Their data packs are English as well.
 9. After generating a personal, annual, multi-system, Vedic, or Zi Wei focus report, run `check_report.mjs --request request.json --report <generated-html>` to check for raw birth information. No output means the check passed. The Zi Wei chart is the one exception: like standard Zi Wei software it prints the true solar time, clock time, and lunar date in the centre, so `check_report` reports `BIRTH_DATA_FOUND` for it. That is expected; tell the user the chart shows their birth time and should be shared with care.
+10. For Life K-Line, follow `reference/life-kline.md`: fetch `kline.json` with `node <skill-directory>/scripts/client.mjs kline --input kline_request.json --output kline.json`, run the Life K-Line brief script documented there to see which bars need commentary, write the four private commentary parts under `kline-parts/`, and build `life-kline.html` with the English Life K-Line builder. On `PART_INVALID`, revise only the listed bars and handle status codes as documented in `reference/life-kline.md`. Life K-Line pages do not generate a PDF.
+11. For K-Line Diary, follow `reference/kline-diary.md`. Before each diary reply, read `about` and `open` through `life_log.mjs`. Let the user describe today before showing the two or three fixed lines returned by `life_review.mjs --day`; ask whether each rings true and save only the user's `yes`, `partly`, or `no` verdict. Keep the chart line, advice, decision, and later result separate. When the user asks about tomorrow, apply the line to their work and log the plan. Build a six-paragraph review with `life_review.mjs`, `life_brief.mjs`, and `life_page.mjs`. Past dates get judgment only; advice belongs to future dates. Never assume a partner or children.
 
 ## Translation contract
 
@@ -172,6 +182,7 @@ The free skill explains the chart and names the user's current situation. It doe
 - Vedic: complete chart HTML/PDF plus an English text data pack and ZIP.
 - Vedic compatibility for two people (the Indian 36-point Milan, past-life karma, birth animals, and Manglik for couples): both charts fetched once each, scored locally with `scripts/vedic_milan.mjs`, conversational only — no file output. Follow the last section of `reference/vedic.md`.
 - Zi Wei: complete chart HTML/PDF plus an English data pack and ZIP; optional Life Palace, Partnership Palace, and Wealth Palace focus reports.
+- Life K-Line: an interactive HTML chart (`reference/life-kline.md`) combining BaZi, Zi Wei Dou Shu, Western, and Vedic astrology from decade cycles down to seconds, with bar-by-bar commentary (HTML only; no PDF).
 - Pair compatibility is conversational only; do not generate a compatibility HTML report. Zi Wei pair analysis follows `reference/ziwei.md`.
 
 Report prompts such as “send this sentence in the conversation” must be English and map to real skill capabilities.

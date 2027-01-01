@@ -12,7 +12,7 @@ import {localizeHtml,assertEnglish,printMissing} from './localize.mjs';
 
 const HERE=dirname(fileURLToPath(import.meta.url));
 const TEMPLATE=readFileSync(join(HERE,'..','..','template','single-brand-en.html'),'utf8');
-const SKILL_VERSION='0.1.1-en.2';
+const SKILL_VERSION='0.1.2-en.1';
 
 export function buildEnglishReport(prof,rep,rect=null){
   if(!prof||prof.schema!=='xuanji.handoff/0.1'||prof.bazi?.status!=='ok'||!prof.method)throw Error('PROFILE_INVALID');

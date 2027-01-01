@@ -2,9 +2,11 @@
 // SPDX-License-Identifier: Apache-2.0
 import {pathToFileURL} from 'node:url';
 import {realpathSync} from 'node:fs';
-import {readPrivateJSON,writePrivateText} from './private_files.mjs';
+import {readPrivateJSON,writePrivateText,writePrivateBytes} from './private_files.mjs';
 
 export const ORIGIN = 'https://api.xuanji-astro.com';
+// The Life K-Line runs on its own server in the United States; every other endpoint stays on ORIGIN.
+export const KLINE_ORIGIN = 'https://kline.xuanji-astro.com:9443';
 const object = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 export class ClientError extends Error {
   constructor(code) {super(code);this.code=code;}
@@ -22,22 +24,22 @@ export function safeData(data) {
   }}
 }
 const birthKeys = ['date','time','city','gender','time_source','time_precision'];
-function birth(v) {
+function birth(v,{sec=false}={}) {
   if (!object(v)||Object.keys(v).some(k=>!birthKeys.includes(k))) fail('INPUT_INVALID');
   if (!v.date||!v.city||!v.gender) fail('MISSING_PARAMETER');
   if (typeof v.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(v.date)) fail('INPUT_INVALID');
   const d=new Date(v.date+'T00:00:00Z');
   if (!Number.isFinite(d.getTime())||d.toISOString().slice(0,10)!==v.date) fail('INPUT_INVALID');
   if (typeof v.city!=='string'||!v.city.trim()||v.city.length>100||!['male','female'].includes(v.gender)) fail('INPUT_INVALID');
-  if (v.time!=null&&(typeof v.time!=='string'||!/^([01]\d|2[0-3]):[0-5]\d$/.test(v.time))) fail('INPUT_INVALID');
-  if(v.time!=null&&v.time_source===undefined) fail('TIME_SOURCE_MISSING');   // 缺少时间来源会让出生证时辰被后续校正覆盖；给了时间就必须说来源
+  if (v.time!=null&&(typeof v.time!=='string'||!(sec?/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/:/^([01]\d|2[0-3]):[0-5]\d$/).test(v.time))) fail('INPUT_INVALID');
+  if(v.time!=null&&v.time_source===undefined) fail('TIME_SOURCE_MISSING');
   if(v.time_source!==undefined&&!['birth_certificate','family_clear','family_rough','unknown'].includes(v.time_source)) fail('INPUT_INVALID');
-  if(v.time_precision!==undefined&&!['minute','within_15min','within_1h','unknown'].includes(v.time_precision)) fail('INPUT_INVALID');
+  if(v.time_precision!==undefined&&!['minute','within_15min','within_1h','unknown',...(sec?['second']:[])].includes(v.time_precision)) fail('INPUT_INVALID');
+  if(sec&&v.time_precision==='second'&&!/:\d\d:\d\d$/.test(v.time||'')) fail('INPUT_INVALID');
 }
-export const KINDS=['health','profile','pair','year','xuanji','vedic','ziwei'];
-// 年度报告（rc.13）：生辰＋哪一年；可选 tz（日子按用户所在时区出）、现在住的地方（中国城市 now_city，国外 now_place {lat,lon}）
-function yearInput(v,{needYear=true}={}){
-  const {year,tz,now_city,now_place,...b}=v;birth(b);
+export const KINDS=['health','profile','pair','year','xuanji','vedic','ziwei','kline'];
+function yearInput(v,{needYear=true,sec=false}={}){
+  const {year,tz,now_city,now_place,...b}=v;birth(b,{sec});
   if(needYear&&(!Number.isInteger(year)||year<1950||year>2100)) fail('INPUT_INVALID');
   if(!needYear&&year!==undefined&&(!Number.isInteger(year)||year<1950||year>2100)) fail('INPUT_INVALID');
   if(tz!==undefined&&(typeof tz!=='string'||tz.length>64||!/^[A-Za-z0-9_+\-\/]+$/.test(tz))) fail('INPUT_INVALID');
@@ -45,10 +47,9 @@ function yearInput(v,{needYear=true}={}){
   if(now_city!==undefined&&(typeof now_city!=='string'||!now_city.trim()||now_city.length>100)) fail('INPUT_INVALID');
   if(now_place!==undefined&&(!object(now_place)||Object.keys(now_place).some(k=>k!=='lat'&&k!=='lon')||typeof now_place.lat!=='number'||typeof now_place.lon!=='number'||Math.abs(now_place.lat)>66||Math.abs(now_place.lon)>180)) fail('INPUT_INVALID');
 }
-// 「玄玑怎么看」（rc.13）：只回结论。rc.14.1 起只给年度、分术用，一事一卜不再调
 const THEMES=['year','事业认可','钱','感情','家庭','工作','迁移远方','自我'];
 function xuanjiInput(v){
-  if(v.kind==='yishi') fail('INPUT_INVALID');   // rc.14.1：一件事成不成不在 Skill 里问玄玑，由创始人断
+  if(v.kind==='yishi') fail('INPUT_INVALID');
   if(v.kind==='year'){const {kind,...r}=v;yearInput(r);return;}
   if(v.kind==='fenshu'){const {kind,theme,...r}=v;if(!THEMES.includes(theme)) fail('INPUT_INVALID');yearInput(r,{needYear:theme==='year'});return;}
   fail('INPUT_INVALID');
@@ -57,11 +58,9 @@ export function validate(kind, input) {
   if(!KINDS.includes(kind)) fail('ENDPOINT_NOT_ALLOWED');
   if(kind==='year'||kind==='xuanji'){if(!object(input)) fail('INPUT_INVALID');kind==='year'?yearInput(input):xuanjiInput(input);if(Buffer.byteLength(JSON.stringify(input),'utf8')>8192) fail('INPUT_TOO_LARGE');return;}
   if(kind==='health'){if(input!==undefined) fail('INPUT_INVALID');return;}
-  if(kind==='vedic'||kind==='ziwei'){if(!object(input)) fail('INPUT_INVALID');birth(input);if(Buffer.byteLength(JSON.stringify(input),'utf8')>8192) fail('INPUT_TOO_LARGE');return;}   // 印占、紫微整盘：只收生辰，跟 profile 一样查
+  if(kind==='kline'){if(!object(input)||input.year!==undefined) fail('INPUT_INVALID');yearInput(input,{needYear:false,sec:true});if(Buffer.byteLength(JSON.stringify(input),'utf8')>8192) fail('INPUT_TOO_LARGE');return;}
+  if(kind==='vedic'||kind==='ziwei'){if(!object(input)) fail('INPUT_INVALID');birth(input);if(Buffer.byteLength(JSON.stringify(input),'utf8')>8192) fail('INPUT_TOO_LARGE');return;}
   if(kind==='profile'){
-    // 「核一核」的回答（接口 answers）：[{year,pick}]，pick 只能是 弱／强／都沾／记不清，最多 12 条；其余照生辰字段严格查
-    // 身强身弱校正（接口 calib）：traits 8 个（A–F 或 null，F＝说不准），events 最多 30 件 {year, domain?, event?, good}；
-    // periods 最多 6 段 {from, to, good}（哪几年整体很难／很顺，一段不超过 15 年），turns 最多 6 个 {year, up}（哪一年开始变好／变差）；跟接口 rc.16 同一套检查
     const {answers,calib,...b}=object(input)?input:{};
     if(!object(input)) fail('INPUT_INVALID');
     birth(b);
@@ -86,10 +85,76 @@ export function validate(kind, input) {
   if(Buffer.byteLength(JSON.stringify(input),'utf8')>8192) fail('INPUT_TOO_LARGE');
 }
 
+// Life K-Line: async job flow (submit -> poll status -> fetch result up to 32 MB).
+// Progress lines report queue position and ETA only, never birth details or chart data.
+const JOB_ID=/^[a-f0-9]{32}$/;
+function klineData(data){
+  if(!object(data)||data.error) fail('RESPONSE_INVALID');
+  safeData(data);
+  if(data.schema!=='xuanji.kline/0.2'||!['ok','time_unknown'].includes(data.status)||(data.status==='ok'&&(!object(data.kline)||!object(data.fine)))) fail('RESPONSE_INVALID');
+  return data;
+}
+async function klinePost(path,body,{fetchImpl,timeoutMs,cap=65536}){
+  const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);
+  try{
+    let response;
+    try{response=await fetchImpl(KLINE_ORIGIN+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),redirect:'error',signal:controller.signal});}
+    catch{fail(controller.signal.aborted?'API_TIMEOUT':'NETWORK_UNAVAILABLE');}
+    const st=response.status;
+    if(![200,202,404,409].includes(st)){try{await response.body?.cancel();}catch{}return{st,data:null};}
+    let data;
+    try{
+      const reader=response.body.getReader();let bytes=0;const chunks=[];
+      while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>cap){await reader.cancel();fail('RESPONSE_TOO_LARGE');}chunks.push(value);}
+      data=JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    }catch(e){if(e instanceof ClientError)throw e;fail(controller.signal.aborted?'API_TIMEOUT':'RESPONSE_INVALID');}
+    return{st,data};
+  }finally{clearTimeout(timer);}
+}
+const INPUT_CODES=/^(INPUT|DATE|TIME|GENDER|CITY|LOCATION|TZ|NOW|AGES|CALENDAR|STRENGTH|SCHOOL|ANSWERS|CALIB)_/;
+// Under 14: refused locally, nothing is sent. Allowed from the 14th birthday.
+export function childGate(date,nowMs=Date.now()){
+  const t=new Date(nowMs),today=[t.getFullYear(),String(t.getMonth()+1).padStart(2,'0'),String(t.getDate()).padStart(2,'0')].join('-');
+  if(today<String(+date.slice(0,4)+14)+date.slice(4)) fail('CHILD_UNDER_14');
+}
+export async function callKline(input,{fetchImpl=globalThis.fetch,timeoutMs=90000,waitMin=20,onProgress=()=>{},sleep=ms=>new Promise(r=>setTimeout(r,ms)),now=()=>Date.now(),today=()=>Date.now()}={}){
+  validate('kline',input);childGate(input.date,today());
+  if(!Number.isInteger(timeoutMs)||timeoutMs<1||timeoutMs>90000||!Number.isInteger(waitMin)||waitMin<1||waitMin>30) fail('CONFIG_INVALID');
+  if(typeof fetchImpl!=='function') fail('ENVIRONMENT_UNSUPPORTED');
+  const o={fetchImpl,timeoutMs},deadline=now()+waitMin*60e3;
+  const submit=async()=>{
+    const {st,data}=await klinePost('/v1/kline',input,{...o,cap:32*1024*1024});
+    if(st===429) fail('RATE_LIMITED');
+    if(st>=500||st===404) fail('API_UNAVAILABLE');   // 404＝服务器上这一块没开：跟他填的生辰没关系，别让他去改城市
+    if(st===200) return{done:klineData(data)};
+    if(st!==202) fail('API_REJECTED');
+    if(!object(data)||data.schema!=='xuanji.job/0.1'||!JOB_ID.test(data.job)) fail('RESPONSE_INVALID');
+    return{job:data.job,v:data};
+  };
+  let s=await submit();if(s.done)return s.done;
+  let job=s.job,v=s.v,lost=0;
+  while(v.status!=='ready'){
+    if(v.status==='failed'||v.status==='cancelled'){const c=String(v.error&&v.error.code||'');fail(INPUT_CODES.test(c)?'API_REJECTED':'API_UNAVAILABLE');}
+    if(v.status!=='queued'&&v.status!=='running') fail('RESPONSE_INVALID');
+    onProgress({status:v.status,ahead:Number.isInteger(v.ahead)?v.ahead:null,eta_sec:Number.isFinite(v.eta_sec)?Math.round(v.eta_sec):null});
+    if(now()>=deadline) fail('KLINE_STILL_RUNNING');
+    await sleep(Math.min(15,Math.max(3,Number(v.retry_after)||5))*1000);
+    const {st,data}=await klinePost('/v1/kline/status',{job},o);
+    if(st===404){if(lost++)fail('KLINE_JOB_LOST');s=await submit();if(s.done)return s.done;job=s.job;v=s.v;continue;}
+    if(st===429||st>=500) continue;
+    if(st!==200||!object(data)||data.job!==job) fail('RESPONSE_INVALID');
+    v=data;
+  }
+  const {st,data}=await klinePost('/v1/kline/result',{job},{...o,cap:32*1024*1024});
+  if(st!==200) fail(st===404?'KLINE_JOB_LOST':st>=500?'API_UNAVAILABLE':'API_REJECTED');
+  return klineData(data);
+}
+
 export async function callAPI(kind,input,{fetchImpl=globalThis.fetch,timeoutMs=90000}={}) {
   validate(kind,input);
   if(!Number.isInteger(timeoutMs)||timeoutMs<1||timeoutMs>90000) fail('CONFIG_INVALID');
   if(typeof fetchImpl!=='function') fail('ENVIRONMENT_UNSUPPORTED');
+  if(kind==='kline') return callKline(input,{fetchImpl,timeoutMs});
   const controller=new AbortController();let timer;
   try {
     const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>{controller.abort();reject(new ClientError('API_TIMEOUT'));},timeoutMs);});
@@ -104,7 +169,8 @@ export async function callAPI(kind,input,{fetchImpl=globalThis.fetch,timeoutMs=9
       let data;
       try {
         const reader=response.body.getReader();let bytes=0;const chunks=[];
-        while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>2*1024*1024){await reader.cancel();fail('RESPONSE_TOO_LARGE');}chunks.push(value);}
+        const cap=kind==='kline'?32*1024*1024:2*1024*1024;
+        while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>cap){await reader.cancel();fail('RESPONSE_TOO_LARGE');}chunks.push(value);}
         data=JSON.parse(Buffer.concat(chunks).toString('utf8'));
       } catch(e) {if(e instanceof ClientError)throw e;fail('RESPONSE_INVALID');}
       if(!object(data)||data.error) fail('RESPONSE_INVALID');
@@ -114,6 +180,7 @@ export async function callAPI(kind,input,{fetchImpl=globalThis.fetch,timeoutMs=9
       else if(kind==='year') {if(data.schema!=='xuanji.year/0.1'||!object(data.bazi))fail('RESPONSE_INVALID');}
       else if(kind==='xuanji') {if(data.schema!=='xuanji.view/0.1'||!['year','fenshu'].includes(data.kind))fail('RESPONSE_INVALID');}
       else if(kind==='vedic') {if(data.schema!=='xuanji.vedic/0.1'||!['ok','time_unknown'].includes(data.status)||(data.status==='ok'&&!object(data.chart)))fail('RESPONSE_INVALID');}
+      else if(kind==='kline') {if(data.schema!=='xuanji.kline/0.2'||!['ok','time_unknown'].includes(data.status)||(data.status==='ok'&&(!object(data.kline)||!object(data.fine))))fail('RESPONSE_INVALID');}
       else if(kind==='ziwei') {if(data.schema!=='xuanji.ziwei/0.1'||!['ok','time_unknown'].includes(data.status)||(data.status==='ok'&&!object(data.chart)))fail('RESPONSE_INVALID');}
       else if(data.schema!=='xuanji.pair/0.1'||!object(data.scope))fail('RESPONSE_INVALID');
       return data;
@@ -122,16 +189,28 @@ export async function callAPI(kind,input,{fetchImpl=globalThis.fetch,timeoutMs=9
   } finally {clearTimeout(timer);}
 }
 
+// "Today" on the Life K-Line follows the request time zone. If this computer disagrees, the person probably lives away from their birthplace and was never asked,
+// so stop and ask first; otherwise today on the chart can be a day off. Cloud machines usually run on UTC and say nothing about location, so they pass
+const TZ_NOTE=(m,r)=>`This computer is set to ${m}, but the request ${r?'says '+r:'has no tz'}. Ask where they live now and set tz to match (add now_city or now_place if it is not their birthplace); then run again with --tz-asked yes`;
+export function tzToAsk(tz,machine=Intl.DateTimeFormat().resolvedOptions().timeZone,at=new Date()){
+  const off=z=>{try{return new Intl.DateTimeFormat('en-US',{timeZone:z,timeZoneName:'longOffset'}).formatToParts(at).find(p=>p.type==='timeZoneName').value;}catch{return null;}};
+  if(!machine||/^(Etc\/)?(UTC|GMT|UCT|Zulu)$/.test(machine)) return null;
+  const m=off(machine),r=tz?off(tz):null;
+  return m===null||m===r?null:TZ_NOTE(machine,tz);
+}
 export async function main(args) {
-  const [kind,...flags]=args;let inputPath,outputPath,timeoutMs=90000;
-  for(let i=0;i<flags.length;i+=2){const key=flags[i],value=flags[i+1];if(!value||value.startsWith('--'))fail('CONFIG_INVALID');if(key==='--input'&&!inputPath)inputPath=value;else if(key==='--output'&&!outputPath)outputPath=value;else if(key==='--timeout-ms')timeoutMs=Number(value);else fail('CONFIG_INVALID');}
+  const [kind,...flags]=args;let inputPath,outputPath,timeoutMs=90000,waitMin=20,tzAsked=false;
+  for(let i=0;i<flags.length;i+=2){const key=flags[i],value=flags[i+1];if(!value||value.startsWith('--'))fail('CONFIG_INVALID');if(key==='--input'&&!inputPath)inputPath=value;else if(key==='--output'&&!outputPath)outputPath=value;else if(key==='--timeout-ms')timeoutMs=Number(value);else if(key==='--tz-asked'&&kind==='kline'&&value==='yes')tzAsked=true;else if(key==='--wait-min'&&kind==='kline')waitMin=Number(value);else fail('CONFIG_INVALID');}
   if(!KINDS.includes(kind))fail('ENDPOINT_NOT_ALLOWED');
   if(kind!=='health'&&(!inputPath||!outputPath))fail('MISSING_PARAMETER');
   if(kind==='health'&&inputPath)fail('INPUT_INVALID');
   let input;
   if(inputPath){try{input=await readPrivateJSON(inputPath,8192);}catch{fail('INPUT_FILE_INVALID');}}
-  const data=await callAPI(kind,input,{timeoutMs});
-  if(outputPath){try{await writePrivateText(outputPath,JSON.stringify(data,null,2)+'\n');}catch{fail('OUTPUT_FILE_UNAVAILABLE');}}
+  if(kind==='kline'){validate('kline',input);childGate(input.date);}
+  if(kind==='kline'&&!tzAsked){const note=tzToAsk(input.tz);if(note){console.error(note);fail('TZ_ASK_FIRST');}}
+  let last='';const progress=p=>{const line=p.status==='queued'?`KLINE_QUEUED ahead=${p.ahead??'?'} eta_sec=${p.eta_sec??'?'}`:`KLINE_RUNNING eta_sec=${p.eta_sec??'?'}`;if(line!==last){console.log(line);last=line;}};
+  const data=kind==='kline'?await callKline(input,{timeoutMs,waitMin,onProgress:progress}):await callAPI(kind,input,{timeoutMs});
+  if(outputPath){try{if(kind==='kline')await writePrivateBytes(outputPath,Buffer.from(JSON.stringify(data)+'\n','utf8'));else await writePrivateText(outputPath,JSON.stringify(data,null,2)+'\n');}catch{fail('OUTPUT_FILE_UNAVAILABLE');}}
   // Never print calculated user data or local paths to tool logs.
   console.log(kind==='health'?(data.ready?'API_READY':'API_WARMING'):'RESULT_SAVED');
 }

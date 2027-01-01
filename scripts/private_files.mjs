@@ -45,7 +45,7 @@ export async function readPrivateJSON(path,maxBytes=8192){
 export async function readPrivateText(path,maxBytes=8192){
   let f;
   try{
-    if(!Number.isInteger(maxBytes)||maxBytes<1||maxBytes>MAX)throw Error();
+    if(!Number.isInteger(maxBytes)||maxBytes<1||maxBytes>MAX_BYTES)throw Error();   // reads may go up to the same 32 MB as binary writes (Life K-Line data is over 10 MB); each caller passes a smaller cap
     if(process.platform==='win32'){const st=await lstat(path);if(!st.isFile()||st.isSymbolicLink()||st.nlink!==1)throw Error();return await windows('read',path,'',maxBytes);}
     if(!posix())throw Error();
     const s=await lstat(path);if(s.isSymbolicLink())throw Error();owned(s);

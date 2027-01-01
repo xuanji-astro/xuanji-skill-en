@@ -1,0 +1,721 @@
+{
+ "八字·十神·正官": {
+  "v1": "Managers or elders may come to assign you serious tasks, and following the rules step by step helps you avoid detours.",
+  "v2": "You may run into signing agreements or clarifying duties soon, and doing your own part well brings the most peace of mind."
+ },
+ "八字·十神·七杀": {
+  "v1": "Tough tasks and competitors tend to show up together, so instead of avoiding them, pick the most critical one to tackle first.",
+  "v2": "Tasks feel heavy and urgent right now, which can also help you make up your mind and push through to open things up."
+ },
+ "八字·十神·正财": {
+  "v1": "Salary, reimbursements, or regular income tend to come up now, so it is a good time to sort out your accounts clearly.",
+  "v2": "Focusing on your main job and steady earnings tends to pay off, and it is easy to double-check your daily budget now."
+ },
+ "八字·十神·偏财": {
+  "v1": "You may hear about bonuses, side income, or business partnerships, though spending on treats and gifts tends to rise too.",
+  "v2": "Money moves quickly right now with frequent deals and social exchanges, so stay alert before spending a large amount."
+ },
+ "八字·十神·食神": {
+  "v1": "Chances for shared meals, desserts, and casual friend meetups increase, and crafting or writing something tends to shine too.",
+  "v2": "You may crave good food and fun lately, which is great for slowly polishing a project and giving yourself room to breathe."
+ },
+ "八字·十神·伤官": {
+  "v1": "Your mind moves fast with one idea after another, just try not to sound too blunt with rigid rules or higher-ups.",
+  "v2": "You may feel eager to speak up, vent, or change rules, and channeling that into creative work goes further than clashing head-on."
+ },
+ "八字·十神·正印": {
+  "v1": "Taking exams, handling paperwork, and finding materials tend to go smoothly, and you can ask seniors whenever you feel unsure.",
+  "v2": "Quiet reading and studying sink in easily right now, and elders or teachers tend to be willing to lend a hand."
+ },
+ "八字·十神·偏印": {
+  "v1": "You may feel drawn to niche skills or behind-the-scenes research, and working quietly alone tends to produce more than crowding into noisy groups.",
+  "v2": "Your intuition feels sharp right now while small talk feels tiring, so skip trends for now and test your offbeat ideas more deeply."
+ },
+ "八字·十神·比肩": {
+  "v1": "Visits and chats with peers, classmates, or former coworkers increase, and teaming up on real work tends to progress better than going solo.",
+  "v2": "Peers may come together to brainstorm with you soon, so agree early on who does what and how benefits are shared."
+ },
+ "八字·十神·劫财": {
+  "v1": "Group gifts and sudden tabs tend to come your way, so hold back your full hand before sharing everything in a joint project.",
+  "v2": "Competition around you feels sharper right now and money can easily slip away, so avoid cosigning or vouching for others on impulse."
+ },
+ "八字·冲年支": {
+  "v1": "Changes may pop up around elders, hometown errands, or your wider surroundings, and out-of-town trips tend to increase too.",
+  "v2": "Things around your roots or elders feel unsettled right now, so you may need a trip home or a shift in outside plans."
+ },
+ "八字·冲月支": {
+  "v1": "Your role, workspace, or coworkers may shift, while matters with parents or siblings can step in at the same time.",
+  "v2": "Your work rhythm may get disrupted lately, as handoffs, team changes, or close family matters ask for your time."
+ },
+ "八字·冲日支": {
+  "v1": "You may bicker over small things with someone close or a partner while your schedule slips, so wait a couple of days before speaking.",
+  "v2": "Close ties may dig into separate sides right now while daily rhythms slip, so focus on bringing back your regular routine first."
+ },
+ "八字·冲时支": {
+  "v1": "Training newcomers, assigning work to staff, or helping younger relatives may bring sudden hiccups, forcing a change to your wrap-up plans.",
+  "v2": "Follow-up plans for your current project may shift at short notice, so keeping a close eye on details and junior staff progress helps."
+ },
+ "八字·合日支": {
+  "v1": "Understanding grows with someone close or a partner, and casual talks tend to bring you closer with plans clicking easily into place.",
+  "v2": "People respond warmly to you right now, so meeting someone you care about or talking with a partner tends to flow well."
+ },
+ "八字·合月支": {
+  "v1": "You tend to click easily with coworkers, clients, or collaborators, making this a good time to revisit any agreement left sitting.",
+  "v2": "Work partnerships feel well synced lately, so bringing up terms and moving shared projects forward tends to gain traction."
+ },
+ "八字·伏吟日柱": {
+  "v1": "Old stuck issues, familiar faces, or past matters may resurface, giving you a good chance to try a new way to sort them out.",
+  "v2": "You may feel like you are spinning in place as old habits or past ties return, so avoid forcing through with the same old approach."
+ },
+ "八字·女命见官杀": {
+  "v1": "Someone may take the initiative to show warmth toward you, and you may also have practical plans to discuss with someone you care about.",
+  "v2": "Things feel livelier in love, as someone may reach out warmly or you and your partner may settle plans for the future."
+ },
+ "八字·男命见财星": {
+  "v1": "You may meet someone you easily click with, and a thoughtful gesture or treating someone you care about to a meal goes a long way.",
+  "v2": "Both romantic warmth and social spending pick up right now, and inviting someone out or caring for close ones leaves a great impression."
+ },
+ "紫微·流X命宫落本命命宫": {
+  "v1": "Your energy returns fully to yourself, making this a great time to change your hairstyle, shift a habit, or reset your pace.",
+  "v2": "You feel firmly in the lead lately, so set aside others' opinions for now and follow what you truly want."
+ },
+ "紫微·化禄入本命命宫": {
+  "v1": "You look relaxed and open, making pleasant surprises more likely, and stepping out actively often brings nice opportunities.",
+  "v2": "Your mood is bright right now, with daily comforts and personal chances feeling fuller, so try not to hold back too much."
+ },
+ "紫微·化权入本命命宫": {
+  "v1": "Things have reached a point where someone has to make the call, and stepping up to set the tone and take charge earns others' respect.",
+  "v2": "Your drive for independence is strong right now, making you want the final say on everything, which makes this a great time to lead the way."
+ },
+ "紫微·化科入本命命宫": {
+  "v1": "Your reputation and poise come through easily now, so speaking up, sharing your work, or meeting key people tends to leave a great impression.",
+  "v2": "Helpful people warm up to you easily right now, so don't force your way through problems when a few tips from an experienced mentor can clear things up."
+ },
+ "紫微·化忌入本命命宫": {
+  "v1": "It is easy to feel conflicted inside and overthink small matters, so hold off on rushing into major decisions for now.",
+  "v2": "Something may feel stuck and frustrating, so instead of spiraling over it, go out for a walk to clear your head."
+ },
+ "紫微·流X命宫落本命兄弟": {
+  "v1": "Your attention tends to center on siblings, old classmates, or collaborators, and your everyday expenses also need a closer look.",
+  "v2": "Lately you are dealing a lot with peers, relatives, or close teammates, so talk things over often and keep the numbers clear."
+ },
+ "紫微·化禄入本命兄弟": {
+  "v1": "Good news may arrive from siblings or collaborators, and sharing a meal or teaming up together often brings something worthwhile.",
+  "v2": "Close peers around you are in good spirits, so asking for a hand or starting a small side project together feels smooth and easy."
+ },
+ "紫微·化权入本命兄弟": {
+  "v1": "Others may take the lead on shared projects or sibling matters, so agree in advance on who makes the final call.",
+  "v2": "Peers or teammates have a strong presence right now, so don't keep giving in during collaborations—state your boundaries clearly."
+ },
+ "紫微·化科入本命兄弟": {
+  "v1": "Conversations with siblings or collaborators stay polite and respectful, and reaching out to a close peer when you hit a snag works well.",
+  "v2": "Both tact and warmth matter among peers right now, and joint proposals or small shared tasks can easily shine."
+ },
+ "紫微·化忌入本命兄弟": {
+  "v1": "Small bills or differing habits can cause friction with siblings or collaborators, so avoid lending money or tying your finances together right now.",
+  "v2": "Snags on a peer's or teammate's side may need your personal attention, so keep enough emergency cash on hand first."
+ },
+ "紫微·流X命宫落本命夫妻": {
+  "v1": "Most of your focus goes toward romance and key relationships, with dates, heart-to-hearts, or coordinating with partners taking up much of your time.",
+  "v2": "It is hard to stay buried in your own work now when you want to talk with someone you care about or put a partner first."
+ },
+ "紫微·化禄入本命夫妻": {
+  "v1": "The mood in romance and close ties feels especially warm, making dinner, a movie with someone you like, or partnership talks enjoyable.",
+  "v2": "Friction with close people is rare right now, so if you meet someone you click with, don't hesitate—a small gift goes a long way."
+ },
+ "紫微·化权入本命夫妻": {
+  "v1": "Someone you care about or a partner may want to call the shots, so give way on small things instead of clashing over who decides.",
+  "v2": "Both sides hold strong opinions in love and partnerships right now, so talking disagreements out openly works better than stewing quietly."
+ },
+ "紫微·化科入本命夫妻": {
+  "v1": "Going out or meeting others with a partner goes smoothly, and leaving room in your words makes misunderstandings easy to clear up.",
+  "v2": "You tend to meet gentle, reliable partners or collaborators right now, and appearing together to discuss serious matters leaves a good impression."
+ },
+ "紫微·化忌入本命夫妻": {
+  "v1": "You may keep replaying a remark from a relationship or partnership until it feels heavy, so taking a few days to cool off helps.",
+  "v2": "Small misunderstandings or unspoken feelings with someone close may surface, and pressing for answers too fast makes it harder to connect."
+ },
+ "紫微·流X命宫落本命子女": {
+  "v1": "Your mind is mostly on your creative work, hobbies, or mentoring newcomers, and if you have children, you may spend extra energy on them too.",
+  "v2": "Lately you feel like taking time for pure fun, polishing a creative project, or keeping an eye on juniors and romantic sparks."
+ },
+ "紫微·化禄入本命子女": {
+  "v1": "Your creative work and plans tend to win people over, and outings, fun, or a light romance feel joyful and deeply satisfying.",
+  "v2": "Inspiration runs high now, mentoring students or junior staff shines, and if you have children, happy moments at home may come your way."
+ },
+ "紫微·化权入本命子女": {
+  "v1": "You tend to get hands-on when guiding juniors or pushing creative projects, though micromanaging too closely can make younger folks feel pressured.",
+  "v2": "You have a strong urge to direct newcomers or creative work, so once the main direction is set, try stepping back a little."
+ },
+ "紫微·化科入本命子女": {
+  "v1": "Work or ideas you share tend to earn praise from people who know their craft, making this a good time to showcase what you have built.",
+  "v2": "Patient reasoning works well with students or juniors, and if you have children, they may stand out in studies or talents."
+ },
+ "紫微·化忌入本命子女": {
+  "v1": "You may worry repeatedly over a project detail, student, or junior teammate, so hold off on impulse spending for hobbies or entertainment.",
+  "v2": "Finishing touches on your work may feel slightly off, and if you have children you may worry more, so revise in steps instead of pushing late."
+ },
+ "紫微·流X命宫落本命财帛": {
+  "v1": "Most of your daily thoughts turn to earning and saving money, making you especially sharp about numbers and value for money.",
+  "v2": "Your focus is centered on your wallet lately, with checking bills, negotiating pay, and comparing prices taking up most of your energy."
+ },
+ "紫微·化禄入本命财帛": {
+  "v1": "Your income channels feel a bit roomier, and negotiating rates, collecting final payments, or taking new orders tends to go more smoothly than usual.",
+  "v2": "You have a bit more room in your budget to pick out nicer things, so use this stretch to set up a few more ways to earn."
+ },
+ "紫微·化权入本命财帛": {
+  "v1": "You may feel bold about both spending and earning, ready to put money in and ask for higher rates. Still, keep a backup cushion before any big expense.",
+  "v2": "To grow your work, you tend to advance money or add more to the pot, so remember to track every payment milestone closely."
+ },
+ "紫微·化科入本命财帛": {
+  "v1": "Pay earned through your reputation and solid craft feels steadier now. It is also a good time to sort out your budget and bills cleanly.",
+  "v2": "Smaller day-to-day cash needs are easy enough to cover right now, and asking a specialist about money questions beats guessing on your own."
+ },
+ "紫微·化忌入本命财帛": {
+  "v1": "Money may feel tight or incoming payments may hit a snag, so hold onto your cash and steer clear of high-risk deals for now.",
+  "v2": "Money matters might make you uneasy right now, so remember to check every bill, loan, and return or exchange item by item."
+ },
+ "紫微·流X命宫落本命疾厄": {
+  "v1": "Your body sends clear signals right away when you are tired or thirsty, so taking care of your sleep and meals is well worth it.",
+  "v2": "Your attention often turns back to how you feel and your daily workspace, where staying comfortable matters more than pushing through."
+ },
+ "紫微·化禄入本命疾厄": {
+  "v1": "Your appetite and energy tend to be in good shape. Soaking your feet and enjoying a tasty meal can help you bounce back quickly.",
+  "v2": "Your body feels cooperative and your mind less tense, so doing some gentle movement to stretch out feels great."
+ },
+ "紫微·化权入本命疾厄": {
+  "v1": "You bring strong energy and grit to tasks, though it is easy to wear yourself out without noticing. Remember to pause once the work is done.",
+  "v2": "Both your temper and physical drive can surge together, so do not ramp up workouts too fast or slam the table when something comes up."
+ },
+ "紫微·化科入本命疾厄": {
+  "v1": "This is a good time to book a checkup and adjust your routine. Seeing a doctor about minor nagging issues brings real peace of mind.",
+  "v2": "You have a balanced approach to self-care now. Eating lighter meals and keeping regular hours helps your condition improve steadily."
+ },
+ "紫微·化忌入本命疾厄": {
+  "v1": "Small chores can drain your energy fast. When you feel worn out or lose your appetite, do not push through—going to bed early helps most.",
+  "v2": "Tension can build up in both your body and mood, so stay up late less, let go of bottled frustration, and give yourself room to unwind."
+ },
+ "紫微·流X命宫落本命迁移": {
+  "v1": "You keep wanting to get out—for a work trip, shopping, meeting new friends, or simply a change of scenery—and just cannot stay cooped up.",
+  "v2": "You have more dealings with the outside world and other places now, and stepping out to see more beats staying shut indoors."
+ },
+ "紫微·化禄入本命迁移": {
+  "v1": "When you are out and about, people tend to greet you warmly and make things easy, so trips, events, or out-of-town work often feel enjoyable.",
+  "v2": "There are plenty of openings and friendly faces outside right now. Getting out and about more may lead you to a promising path."
+ },
+ "紫微·化权入本命迁移": {
+  "v1": "You carry strong presence when stepping onto outside stages, making this a good time to lead new ground on your own, though watch your tone in unfamiliar rooms.",
+  "v2": "There is more running around and competition outside, so you may need to make the calls yourself and plan travel routes ahead of time."
+ },
+ "紫微·化科入本命迁移": {
+  "v1": "You come across well in public now, so work trips, talks, client meetings, or asking out-of-town friends for help tend to go smoothly and gracefully.",
+  "v2": "While out, you tend to meet polite people who are easy to talk with, and showing up in a fresh setting leaves a nice impression."
+ },
+ "紫微·化忌入本命迁移": {
+  "v1": "When heading out, you may run into traffic, schedule changes, or get turned around in unfamiliar places, so leave yourself extra buffer time.",
+  "v2": "You may not feel up to dealing with strangers. On longer trips, double-check your ID and tickets, and skip overly crowded spots."
+ },
+ "紫微·流X命宫落本命交友": {
+  "v1": "Your attention goes straight to friends, coworkers, and clients, with plenty of group chats, meetups, and sorting out who handles what.",
+  "v2": "Socializing and teamwork take center stage now, and lending a hand or asking someone to pitch in happens all the time."
+ },
+ "紫微·化禄入本命交友": {
+  "v1": "Friends and clients bring welcome news now. Treating someone to a meal and having a relaxed chat often opens up new possibilities.",
+  "v2": "The mood in your circle feels warm, with coworkers and reports pitching in smoothly, and sharing resources leaves everyone happy."
+ },
+ "紫微·化权入本命交友": {
+  "v1": "Coworkers and friends around you have strong opinions. When leading a group, hearing everyone out takes less effort than deciding everything solo.",
+  "v2": "Your friends and clients include some strong personalities, so draw clear lines around who owns what whenever you team up."
+ },
+ "紫微·化科入本命交友": {
+  "v1": "Word travels fast in your circle, and coworkers or longtime clients are glad to put in a good word for you. It is a good time to tend those ties.",
+  "v2": "You have thoughtful, dependable friends around you, so asking your circle when you feel unsure quickly gives you a clearer sense of things."
+ },
+ "紫微·化忌入本命交友": {
+  "v1": "Teamwork or client requests may stall over miscommunication, so hold off on lending money, co-signing loans, or taking the blame for someone else.",
+  "v2": "You might worry too much over friends or people you manage. Kindness is one thing, but keep your principles and boundaries crystal clear."
+ },
+ "紫微·流X命宫落本命官禄": {
+  "v1": "Your mind keeps circling back to work, project timelines, or study tasks, to the point that slowing down can almost feel like something is missing.",
+  "v2": "Main responsibilities take top priority now, with sorting out current tasks and pushing deadlines taking up most of your headspace."
+ },
+ "紫微·化禄入本命官禄": {
+  "v1": "Work feels rewarding, and your current projects tend to move smoothly. Even putting in extra hours feels like building real results.",
+  "v2": "You tend to see clear feedback in work or studies. Taking on a new task tends to turn out well."
+ },
+ "紫微·化权入本命官禄": {
+  "v1": "At work, you tend to step into a lead role. It is a good time to show how you coordinate on the spot and make the call.",
+  "v2": "Your goals are clear and your standards are high. Leading the charge works well, just try not to push coworkers too hard."
+ },
+ "紫微·化科入本命官禄": {
+  "v1": "Your professional work is easy to notice. Presenting plans, taking exams or interviews, or tidying up workflows can all shine.",
+  "v2": "Order and reputation matter most at work. Turning in solid, step-by-step results helps more than chasing the spotlight."
+ },
+ "紫微·化忌入本命官禄": {
+  "v1": "Work may bring repeated revisions or last-minute extras. Hold off on quitting or switching jobs, and get through what is right in front of you first.",
+  "v2": "It is easy to feel anxious about career progress. The busier you get, the easier it is to miss details, so check key files twice before sending."
+ },
+ "紫微·流X命宫落本命田宅": {
+  "v1": "Your thoughts keep turning toward home. You may feel like tidying up, adding an appliance, or sharing a few warm home-cooked meals with family.",
+  "v2": "Home matters, renting or getting a place, or looking after family assets take center stage. You feel most at ease in familiar rooms."
+ },
+ "紫微·化禄入本命田宅": {
+  "v1": "The mood at home feels warm and cheerful. Picking up a handy big item, setting up a cozy corner, or hearing good news about housing is common.",
+  "v2": "Staying home feels especially nourishing. Family gets along well, and household assets or a storefront shop tend to do nicely too."
+ },
+ "紫微·化权入本命田宅": {
+  "v1": "Home may see a deep clean, remodeling, or new house rules. Everyone giving a little ground helps keep bickering away.",
+  "v2": "You have plenty of ideas for the house. Before moving furniture or managing household spending, check in with the people you live with."
+ },
+ "紫微·化科入本命田宅": {
+  "v1": "A neat, well-kept home feels soothing to look at. Visits with neighbors and relatives go smoothly, and it is a good time for house hunting.",
+  "v2": "You appreciate a quiet, orderly home. Now is a good time to sort and file property papers or old family keepsakes."
+ },
+ "紫微·化忌入本命田宅": {
+  "v1": "Pipes or appliances may act up, or house and family chores may wear on your nerves. Avoid rushing into any property deal right now.",
+  "v2": "Home can feel a bit stuffy. Keep an eye on household repairs, and choose a gentler tone when talking with family."
+ },
+ "紫微·流X命宫落本命福德": {
+  "v1": "You care more about whether you are truly happy. You are willing to spend time on small hobbies and figure out what your heart wants.",
+  "v2": "Mental comfort and inner thoughts take the lead. Arrange things in a way that feels good, and do not be too hard on yourself."
+ },
+ "紫微·化禄入本命福德": {
+  "v1": "Your outlook opens up. A good cup of tea or some music can brighten half your day, and spending a little for a good mood is worth it.",
+  "v2": "Small annoyances are less likely to bother you. Food, drinks, and leisure tend to hit the spot, so feel free to treat yourself."
+ },
+ "紫微·化权入本命福德": {
+  "v1": "Your mind spins fast, and sitting idle tends to make you overthink. Pick a physical hobby to let that extra energy out.",
+  "v2": "Your tastes are strong and your standards are high. Pick only the things and activities you truly like, just do not dwell on them silently."
+ },
+ "紫微·化科入本命福德": {
+  "v1": "There is a quiet steadiness inside you. Reading a book, sipping tea, or visiting a gallery quickly settles any restlessness.",
+  "v2": "Your inner life feels rich, and you know how to talk yourself through bumps. Chatting with a tasteful friend relieves stress well."
+ },
+ "紫微·化忌入本命福德": {
+  "v1": "Your mind may race at night, tossing and turning over worries. Scroll your phone less, take a hot shower, and go to bed early.",
+  "v2": "Mental drain comes easily, with one small thing looping endlessly in your head. Stepping outside for some sun helps a lot."
+ },
+ "紫微·流X命宫落本命父母": {
+  "v1": "You may deal more with parents, teachers, bosses, or official paperwork. Stay attentive when signing forms or getting stamps.",
+  "v2": "Expectations from elders and higher-ups tend to take focus. Getting rules and manners right saves you plenty of trouble."
+ },
+ "紫微·化禄入本命父母": {
+  "v1": "Parents, elders, or your direct manager are in a good mood. Asking for help tends to bring support, and paperwork approvals go smoothly.",
+  "v2": "Support from seniors runs strong. Advice and resources from older relatives or workplace mentors tend to be practical and helpful."
+ },
+ "紫微·化权入本命父母": {
+  "v1": "Bosses or parents speak with weight and keep a firm hand. Pushing back head-on gets you nowhere, so ask clearly what they expect first.",
+  "v2": "Rules and evaluations from above tighten up. Prepare your documents to standard ahead of time instead of scrambling at the last minute."
+ },
+ "紫微·化科入本命父母": {
+  "v1": "Signing contracts, submitting reports, or processing IDs tends to pass smoothly. Elders and higher-ups also tend to view you warmly.",
+  "v2": "Clear paperwork and polite communication go furthest. Getting a signature or endorsement from someone in authority tends to go smoothly."
+ },
+ "紫微·化忌入本命父母": {
+  "v1": "Paperwork may take an extra trip or two. When elders nag, listen first and hold off on snapping back right away."
+ },
+ "西洋·月亮过本命第1宫": {
+  "v1": "Your feelings show right on your face today. Move at your own pace and take good care of yourself first.",
+  "v2": "Today you may care more about how others see you. Put on something comfortable and avoid forcing yourself to please anyone."
+ },
+ "西洋·月亮过本命第2宫": {
+  "v1": "You may feel especially tuned in to shopping, ordering takeout, or crunching numbers today, making it a good time to sort out loose bills.",
+  "v2": "You tend to be extra mindful of spending and tangible comforts today, when a good meal or checking your balances brings peace of mind."
+ },
+ "西洋·月亮过本命第3宫": {
+  "v1": "Messages and errands tend to pile up today, making it a good time to chat with friends, write, or handle nearby tasks.",
+  "v2": "Your mind may stay restless today, and time tends to fly while browsing updates, calling people, or dropping in on neighbors and classmates."
+ },
+ "西洋·月亮过本命第4宫": {
+  "v1": "You may feel especially drawn to home today, where heading back early to tidy up and cook something warm beats going out to socialize.",
+  "v2": "Thoughts of your hometown and parents may surface today, and unwinding in a familiar home space tends to settle your mind quickly."
+ },
+ "西洋·月亮过本命第5宫": {
+  "v1": "A playful mood tends to kick in today, making it a good time to catch a movie, meet someone you like, or create something small.",
+  "v2": "You may not feel like sticking only to serious work today, so playing with pets or browsing a market for little trinkets brings simple joy."
+ },
+ "西洋·月亮过本命第6宫": {
+  "v1": "Today is a good time to check off piled-up errands one by one while minding your digestion, drinking water, and turning in early.",
+  "v2": "You tend to be extra picky about details and neatness today, so tidying your desk, doing routine reports, or eating lightly feels best."
+ },
+ "西洋·月亮过本命第7宫": {
+  "v1": "You may not feel like staying alone today, and sharing a meal and chat with someone close, a partner, or a friend feels comforting.",
+  "v2": "You tend to put others' feelings first today, and a deep, honest chat with a collaborator or someone you care about works well."
+ },
+ "西洋·月亮过本命第8宫": {
+  "v1": "Your thoughts may run deep today, drifting toward shared expenses, tax reimbursements, or the unspoken truths behind someone's words.",
+  "v2": "Your mood tends to be sensitive today, with little appetite for noisy gatherings, yet you may smoothly sort out complicated accounts."
+ },
+ "西洋·月亮过本命第9宫": {
+  "v1": "Your mind may wander toward faraway places today, making it a good time to read deeply, plan a trip, or text an out-of-town friend.",
+  "v2": "Your perspective tends to widen today, so try not to get bogged down in small hassles while learning something new or shifting your angle."
+ },
+ "西洋·月亮过本命第10宫": {
+  "v1": "You may draw extra attention at work or in public today, making it a good time for key reports or meeting with leadership.",
+  "v2": "A strong sense of duty may kick in today to deliver real results, though try not to let work crowd out time at home."
+ },
+ "西洋·月亮过本命第11宫": {
+  "v1": "Today is a good time to mingle with your circles, join a meetup or group chat, and meet friends to share future goals.",
+  "v2": "You tend to click best with like-minded friends today, and brainstorming together may spark better ideas than thinking on your own."
+ },
+ "西洋·月亮过本命第12宫": {
+  "v1": "You may feel sleepy or crave quiet today, so skip unnecessary plans, put on some music, and rest early to recharge.",
+  "v2": "Your intuition tends to be sharp while your energy stays low today, making quiet solo wrap-ups feel much better than forced socializing."
+ },
+ "西洋·小限第1宫": {
+  "v1": "In this phase, the spotlight tends to return to you, putting a fresh look, a new direction, or caring for your body first.",
+  "v2": "This cycle may test your personal energy while showing your strength, making it a good time to take the lead on restarting plans."
+ },
+ "西洋·小限第2宫": {
+  "v1": "Earning, saving, and taking stock of what you have tend to take center stage in this cycle, from negotiating pay to trimming extra spending.",
+  "v2": "Material stability tends to weigh more in this phase, so focus first on turning skills into income and balancing your budget."
+ },
+ "西洋·小限第3宫": {
+  "v1": "Getting around and staying in touch tend to pick up in this cycle, with studying for exams, writing, or short trips taking turns.",
+  "v2": "Updates from relatives, neighbors, and classmates may keep arriving in this phase, where clear speaking and writing go a long way."
+ },
+ "西洋·小限第4宫": {
+  "v1": "Your focus tends to return to home and roots in this cycle, making renovating, moving, family time, or inner calm what matters most.",
+  "v2": "Outside bustle may quiet down in this phase, as organizing your home and sorting out family matters brings a steady sense of grounding."
+ },
+ "西洋·小限第5宫": {
+  "v1": "Creativity, romance, and self-expression stand out in this cycle, whether through a heartfelt relationship or polishing a project you truly care about.",
+  "v2": "This phase highlights hobbies, personal projects, and playfulness, and if you have children, your time together tends to grow as well."
+ },
+ "西洋·小限第6宫": {
+  "v1": "This cycle feels down-to-earth, centering on smoothing out workflows, guiding junior teammates, and fine-tuning your daily sleep and work routines.",
+  "v2": "Daily errands and hands-on tasks may fill this phase, making steady routines and a regular checkup well worth your time."
+ },
+ "西洋·小限第7宫": {
+  "v1": "Going solo may feel tough in this cycle, as key collaborations, long-term agreements, or close relationships take center stage.",
+  "v2": "Relationships and partnerships move front and center in this phase, where learning to meet someone close or a partner halfway opens more doors."
+ },
+ "西洋·小限第8宫": {
+  "v1": "This cycle often touches shared finances, loans, dividends, or deeper mindset shifts, so try not to fear letting go of old baggage.",
+  "v2": "Money and relationships tend to grow more complex in this phase, where reading the fine print and people carefully beats chasing quick relief."
+ },
+ "西洋·小限第9宫": {
+  "v1": "Your horizons tend to stretch outward in this cycle, often bringing further study, visa plans for distant travel, or fresh social circles.",
+  "v2": "Old stubborn assumptions may give way in this phase, when learning from a reliable mentor or exploring a new city brings fresh momentum."
+ },
+ "西洋·小限第10宫": {
+  "v1": "This cycle puts your career, reputation, and long-term standing to the test. Stepping up to your duties and showing real results tends to move you upward.",
+  "v2": "People around you are watching your work performance closely right now. Openings for a promotion, a career shift, or building your name may show up here."
+ },
+ "西洋·小限第11宫": {
+  "v1": "This cycle leans on your circle and friends for support. It is a good time to join industry groups, gather resources, and set long-term goals.",
+  "v2": "Group events and social gatherings tend to pick up in this phase. Pulling people together lets you accomplish things you could not do alone."
+ },
+ "西洋·小限第12宫": {
+  "v1": "This cycle is a good time to keep a low profile, settle old business, and save time for yourself. Build your strength quietly behind the scenes.",
+  "v2": "You do not always need to rush into the spotlight right now. Spending quiet time with yourself, resting well, and wrapping up loose ends pays off more."
+ },
+ "西洋·月亮柔和相位本命太阳": {
+  "v1": "Over these few hours, your mood and thoughts line up smoothly. You get things done briskly, and conversations with elders or bosses flow easily.",
+  "v2": "You feel energized yet calm right now. Pull out an important task that has been stuck and give it a push, as it tends to move forward."
+ },
+ "西洋·月亮紧张相位本命太阳": {
+  "v1": "Over these few hours, you may feel bottled up and clash with elders or loved ones over pride. Try not to push back head-on.",
+  "v2": "Your feelings and thoughts feel tangled for now, and everyone can seem overly critical. Save important talks for another day to spare yourself the hassle."
+ },
+ "西洋·月亮柔和相位本命月亮": {
+  "v1": "Over these few hours, your mood feels quiet yet deeply comfortable. Chatting with family or friends or having a home-cooked meal feels especially cozy.",
+  "v2": "Your emotions feel steady right now, with no fuss or anxiety. Just go through your everyday chores at your usual unhurried pace."
+ },
+ "西洋·月亮紧张相位本命月亮": {
+  "v1": "Over these few hours, you may feel oddly irritable or sensitive, and small things at home can touch a nerve. Pause before snapping back.",
+  "v2": "Your mood feels like a roller coaster right now, swinging up and down. Find a quiet corner, have a glass of warm water, and catch your breath."
+ },
+ "西洋·月亮柔和相位本命水星": {
+  "v1": "Over these few hours, your mind is sharp and your words flow smoothly. Sending emails, writing copy, or meeting to talk things through goes well.",
+  "v2": "Communication comes easily right now, letting you say what is on your mind clearly. Taking notes and sorting through ideas tends to be very productive."
+ },
+ "西洋·月亮紧张相位本命水星": {
+  "v1": "Over these few hours, words may slip out before you think, and it is easy to miss a line or mishear someone. Read important replies twice.",
+  "v2": "Your mouth may run ahead of your thoughts, leading to talking past each other. Hold off on signing contracts or checking transfer numbers for now."
+ },
+ "西洋·月亮柔和相位本命金星": {
+  "v1": "Over these few hours, your mood feels warm and sweet. Sharing a meal, grabbing afternoon tea, picking out a nice outfit, or complimenting someone lands well.",
+  "v2": "People warm up to you easily right now, and you have no wish to sweat small stuff. Gathering to chat or picking out a few favorite small items fits well."
+ },
+ "西洋·月亮紧张相位本命金星": {
+  "v1": "Over these few hours, you may soothe yourself with shopping or sweet treats. Also try not to nitpick when talking with people close to you.",
+  "v2": "Cravings and an urge to spend are strong right now. Pause three seconds before swiping your card to ask if it is worth it, and don't blow up small relationship friction."
+ },
+ "西洋·月亮柔和相位本命火星": {
+  "v1": "Over these few hours, your drive kicks in fast. Knock out the physical chores or errands you have been putting off in one steady sweep.",
+  "v2": "You feel bold and quick on your feet right now. Working up a sweat at the gym or settling a stuck little task feels deeply satisfying."
+ },
+ "西洋·月亮紧张相位本命火星": {
+  "v1": "Over these few hours, your temper can flare at a spark. Slow down when chopping vegetables, walking, or driving, and don't race anyone for a few seconds.",
+  "v2": "Patience wears thin right now, tempting you to rush others or snap back. Taking a brisk walk to burn off the heat tends to work better."
+ },
+ "西洋·月亮柔和相位本命木星": {
+  "v1": "Over these few hours, your outlook feels wide open and generous. Helpful people tend to lend a hand, and talks over terms feel easygoing and fair.",
+  "v2": "Your appetite and flow feel great right now. Running paperwork, asking someone for a hand, or sitting down for a hearty meal tends to go smoothly."
+ },
+ "西洋·月亮紧张相位本命木星": {
+  "v1": "Over these few hours, it is easy to overeat or say yes to too much on a whim. Know your limits and avoid making big promises.",
+  "v2": "Both your appetite and ambition run a bit high right now. Clear out your shopping cart first, and hold back from boasting or promising too much."
+ },
+ "西洋·月亮柔和相位本命土星": {
+  "v1": "Over these few hours, your mind feels remarkably steady. You have the patience to finish dry spreadsheets, bookkeeping, or tidying up around the house.",
+  "v2": "You feel grounded rather than restless right now. Taking things step by step by the book to wrap up your duties leaves you feeling settled."
+ },
+ "西洋·月亮紧张相位本命土星": {
+  "v1": "Over these few hours, your energy may drag and tasks feel a beat slow. Don't force yourself too hard; start with the simplest thing on your list.",
+  "v2": "It may feel like someone is tugging at your collar with extra pressure today. Take care of your lower back and mood, and don't be too hard on yourself."
+ },
+ "西洋·月亮柔和相位本命上升": {
+  "v1": "Over these few hours, you look and feel refreshed. Meeting clients, taking photos, or stepping out to socialize tends to leave a warm impression.",
+  "v2": "You are in good form right now and open to saying hello first. Simply showing up in person tends to bring people closer."
+ },
+ "西洋·月亮紧张相位本命上升": {
+  "v1": "Over these few hours, you may just want to stay home bare-faced and skip putting on a polite smile. Slip away for some peace and quiet if you can.",
+  "v2": "Your look and energy are drooping a little right now. Reschedule important meetings if possible, and leave yourself room to catch your breath."
+ },
+ "西洋·月亮柔和相位本命天顶": {
+  "v1": "Over these few hours, your work shines noticeably. Speaking up in a meeting or handing work to your manager tends to earn thoughtful praise.",
+  "v2": "You handle things with clear structure right now. Updating a boss or elder on your progress tends to bring a nod of approval."
+ },
+ "西洋·月亮紧张相位本命天顶": {
+  "v1": "Over these few hours, your boss may push for work while home matters pull at you. Try not to lose your temper on the spot.",
+  "v2": "This half day, it may feel like eyes are on your work. Just deliver to standard and leave the stress away from the dinner table."
+ },
+ "西洋·过境太阳柔和相位本命要点": {
+  "v1": "Your presence stands out over the next couple of days. Speaking up in meetings, pitching plans, or meeting key people tends to earn warm approval.",
+  "v2": "Your energy feels strong these few days. It is a good time to show the groundwork you quietly built instead of hiding in the corner."
+ },
+ "西洋·过境太阳紧张相位本命要点": {
+  "v1": "Over the next few days, you may butt heads with a boss, an elder, or someone pushy. There is no need to fight just to prove a point.",
+  "v2": "Your pride may feel bruised these days. If someone calls you out or nitpicks, take a deep breath first and focus on finishing the real work."
+ },
+ "西洋·过境水星柔和相位本命要点": {
+  "v1": "Your mind feels sharp and your words land well over the next few days. Writing reports, discussing terms, or learning new software tends to move fast.",
+  "v2": "It tends to be easy to reach people these days. Catch up on overdue emails, review contracts, and schedule the conversations you have been putting off."
+ },
+ "西洋·过境水星紧张相位本命要点": {
+  "v1": "Over the next few days, messages may go to the wrong chat or parcels to the wrong address. Check your schedule before leaving and don't rush to sign.",
+  "v2": "Conversations may easily go in circles these days. Sending a quick text to confirm important plans is the safest move."
+ },
+ "西洋·过境金星柔和相位本命要点": {
+  "v1": "Warmth touches your social life and finances these next few days. Dates, heartfelt talks, raise discussions, or browsing for nice finds tend to go smoothly.",
+  "v2": "People around you feel kinder these days. Picking up a small gift, joining a gathering, or even receiving a modest payment all come naturally."
+ },
+ "西洋·过境金星紧张相位本命要点": {
+  "v1": "Over the next few days, you may spend impulsively on things you don't need. Also avoid bickering with loved ones over who gives more.",
+  "v2": "Sweets and pretty things look extra tempting these days, and spending is hard to rein in. In close relationships, remember to praise more and nitpick less."
+ },
+ "西洋·过境火星柔和相位本命要点": {
+  "v1": "You feel full of energy over the next couple of days. Clearing backlogged tasks, tackling tough projects, or working out feels great.",
+  "v2": "Your actions feel decisive without dragging your feet these days. It is a good time to nudge things you usually hesitate to follow up on."
+ },
+ "西洋·过境火星紧张相位本命要点": {
+  "v1": "Tempers and impatience sit close to the surface these next few days. Don't rush your tasks, and take extra care with knives, cycling, and sharp words.",
+  "v2": "You may run into urgent messes or people with sharp words these days. Step around direct clashes and watch out for small bumps and bruises."
+ },
+ "西洋·水星逆行": {
+  "v1": "During Mercury retrograde, gadgets, transit, and communication tend to hiccup. Back up your files often, though old friends may reach out more.",
+  "v2": "Plans and schedules can shift without warning right now. Leave ten minutes early, read contracts line by line, and revisit old projects."
+ },
+ "西洋·生日": {
+  "v1": "Today is your birthday, another full trip around the sun. Have something warm to eat, make a fresh wish, and step forward.",
+  "v2": "Your annual personal day has arrived. Whether you celebrate big or small, remember to treat yourself kindly."
+ },
+ "西洋·行星时·太阳": {
+  "v1": "Over the next hour or two, your presence feels steady and dignified. It is a good window to brief your boss, sign major contracts, or speak in public.",
+  "v2": "This stretch suits handling formal, open matters. Asking someone influential for help or making key decisions tends to go well."
+ },
+ "西洋·行星时·月亮": {
+  "v1": "For the next hour or two, your heart feels gentle. Calling home, cooking a meal, or tending to how people nearby feel fits right in.",
+  "v2": "This stretch works well for tidying up, picking up daily essentials, and sharing a few warm, heartfelt words with someone close."
+ },
+ "西洋·行星时·火星": {
+  "v1": "Energy and drive run high for the next hour or two. Going for a run or moving heavy things feels great, just don't spend it arguing.",
+  "v2": "This stretch is great for tackling tough tasks or physical chores. If something irritates you, hold back for a moment before speaking."
+ },
+ "西洋·行星时·水星": {
+  "v1": "Your thoughts move fast for the next hour or two. Replying to emails, editing drafts, studying vocabulary, or asking around for info goes quickly.",
+  "v2": "This stretch is sharp for discussing plans, checking numbers, and sending messages. Bargaining over small items also tends to go smoothly."
+ },
+ "西洋·行星时·木星": {
+  "v1": "A warm, generous tone fills the next hour or two. Handling paperwork, applying for resources, or discussing partnership terms tends to go in your favor.",
+  "v2": "This is a good time to ask for a hand, discuss pay, or look at future plans. Try not to be too penny pinching in your mindset."
+ },
+ "西洋·行星时·金星": {
+  "v1": "A touch of beauty and sweetness fills the next hour or two. Dates, photos, picking out gifts, or making peace tend to work well.",
+  "v2": "This stretch feels cozy for shopping for clothes, getting a haircut, tidying your desk, or spending sweet time with someone you care about."
+ },
+ "西洋·行星时·土星": {
+  "v1": "The pace slows down for the next hour or two, yet feels solid. Wrap up loose ends, archive files, and check for gaps, while holding off on new starts.",
+  "v2": "This is a good time to settle old tasks and set clear rules quietly. Rushing to launch something new tends to hit a closed door."
+ },
+ "西洋·过境上升碰本命太阳": {
+  "v1": "For these few minutes, it is your turn in the spotlight. Saying hello first or speaking up makes it easy for people to remember you.",
+  "v2": "Your presence feels unmistakable right this moment. Use these ten minutes or so to bring your best skill forward."
+ },
+ "西洋·过境上升碰本命月亮": {
+  "v1": "For a few minutes, your heart may feel suddenly soft or a little tender. Wanting to share something personal or post a moment is completely natural.",
+  "v2": "Feelings may swell up all at once right now. Don't bottle them up; have a sip of water or text someone you care about."
+ },
+ "西洋·过境上升碰本命水星": {
+  "v1": "Your words flow smoothly over these few minutes. It's a good time to send that reply or share that idea while it's still fresh.",
+  "v2": "Right now your mind and words are in sync. You can quickly call to clear something up or type out a few clear lines."
+ },
+ "西洋·过境上升碰本命金星": {
+  "v1": "A warm smile goes a long way over these few minutes. It's a nice moment to ask someone out, offer a compliment, or pick up a small treat you love.",
+  "v2": "You carry an easy warmth right now. If you share a photo or say something gentle, others tend to take it warmly."
+ },
+ "西洋·过境上升碰本命火星": {
+  "v1": "Your temper and hands tend to jump ahead over these few minutes. Pause three seconds before placing an order, snapping back, chopping vegetables, or rushing along.",
+  "v2": "You may feel fired up right now and want to decide or snap back on the spot. Take a breath and wait fifteen minutes before choosing."
+ },
+ "西洋·过境上升碰本命木星": {
+  "v1": "You come across as especially open and generous over these few minutes. It's a good time to say hello or ask someone for a favor.",
+  "v2": "Your presence makes a warm impression right now. Walking in to meet people, speaking up, or sending a message can set a cheerful tone."
+ },
+ "西洋·过境上升碰本命土星": {
+  "v1": "The mood turns a bit serious over these few minutes. Let the other person finish speaking first, and hold off on making big promises out loud.",
+  "v2": "Things may feel a little stiff or stuck right now. Slow your pace slightly and double-check the details before you agree."
+ },
+ "印占·运的主星坐第1宫": {
+  "v1": "In this cycle, big and small matters keep coming back to you. Building your physical strength and setting fresh goals are your most practical tasks.",
+  "v2": "During this phase, your own well-being shapes how things unfold. Take good care of yourself first; with steady energy, everything moves forward more easily."
+ },
+ "印占·运的主星坐第2宫": {
+  "v1": "In this cycle, earning, saving, and time with family take a bigger role. Your way of speaking and your eating habits tend to shift along with them.",
+  "v2": "Daily bills and your bank balance take center stage in this phase. Family gatherings and protecting your household savings may ask for the most thought."
+ },
+ "印占·运的主星坐第3宫": {
+  "v1": "In this cycle, you make headway by getting out there and honing practical skills. Interactions with siblings and neighbors may also pick up.",
+  "v2": "Thinking alone won't move things in this phase. Step out, learn by trying, pick up a useful craft, or spend time writing and drawing."
+ },
+ "印占·运的主星坐第4宫": {
+  "v1": "In this cycle, home, your mother, and house or car matters take the lead. Feeling settled inside matters more than pushing hard on the outside.",
+  "v2": "You may spend this phase renovating, moving, caring for your mom, or sorting out a car or home. Settling your home base brings real peace of mind."
+ },
+ "印占·运的主星坐第5宫": {
+  "v1": "In this cycle, study, exams, dating, or refining creative work come up more often. If you have children, they may also be on your mind more.",
+  "v2": "Fresh ideas and romance both stir in this phase. Guiding younger folks or pouring effort into a real craft tends to pay off well later."
+ },
+ "印占·运的主星坐第6宫": {
+  "v1": "In this cycle, daily work chores and evaluations are hard to avoid. Tackling problems one by one builds real skill along the way.",
+  "v2": "This phase tests your patience and daily routine. Keep loans and debts tidy, and notice small signals from your body instead of pushing through."
+ },
+ "印占·运的主星坐第7宫": {
+  "v1": "In this cycle, your relationship with a partner, long-term collaborations, or out-of-town clients take the spotlight. Learning to talk things through makes all the difference.",
+  "v2": "Going it alone rarely works well in this phase. Agreeing on roles with a collaborator or someone close to you helps both sides win."
+ },
+ "印占·运的主星坐第8宫": {
+  "v1": "In this cycle, unplanned shifts, reimbursements, taxes, or old accounts may surface. Keep a steady temper and untangle them step by step.",
+  "v2": "This phase may look bumpy on the surface, yet it nudges you to clear away shaky old arrangements. Avoid head-on clashes with others."
+ },
+ "印占·运的主星坐第9宫": {
+  "v1": "In this cycle, visiting good teachers, listening to elders, or traveling to study brings real value. Looking further ahead helps you avoid detours.",
+  "v2": "You may meet helpful mentors or fresh perspectives in this phase. Travel a bit more and give yourself room to see the bigger picture."
+ },
+ "印占·运的主星坐第10宫": {
+  "v1": "In this cycle, chances to take charge at work and deliver real results come straight at you. Building a solid reputation through steady effort works best.",
+  "v2": "Others notice your role and performance during this phase. Take on key tasks and refine them carefully—promotions or new roles often grow from this."
+ },
+ "印占·运的主星坐第11宫": {
+  "v1": "In this cycle, it's time to gather what you've planted. Connections you built earlier and old friends can often help bring good outcomes together.",
+  "v2": "Your social circle grows quickly in this phase. Keep in touch with peers and friends; extra income and solid openings often come through people you know."
+ },
+ "印占·运的主星坐第12宫": {
+  "v1": "In this cycle, overseas ties, long trips, or large expenses increase. You may also feel like sitting quietly on your own to unwind.",
+  "v2": "Money tends to flow out in this phase. Spending on learning, travel, or rest is worth more than impulse spending, and try not to stay up late."
+ },
+ "印占·星宿九分·本宿": {
+  "v1": "Today it's easy to dwell on your flaws over and over. Don't be hard on yourself—just eat your meals and go about your day as usual.",
+  "v2": "You may feel a bit stubborn today, with thoughts leaning inward. Consider leaving major decisions until tomorrow before you lock them in."
+ },
+ "印占·星宿九分·财宿": {
+  "v1": "Your funds and resources feel supportive today. Following up on payments, signing orders, picking up essentials, or discussing pay tends to move smoothly.",
+  "v2": "Tasks move along smoothly today, and the effort you put in tends to bring tangible returns. It's a good day to handle important errands early."
+ },
+ "印占·星宿九分·难宿": {
+  "v1": "Traffic jams, slow paperwork, or last-minute schedule changes may pile up today. Leave yourself extra buffer time and avoid rushing.",
+  "v2": "Small hiccups and bumps are more likely today. Try not to lose your temper—just sort things out patiently one item at a time."
+ },
+ "印占·星宿九分·安宿": {
+  "v1": "Today tends to be calm with few big waves. Keep your daily work moving step by step, and head home early for a warm bowl of soup.",
+  "v2": "This day brings fewer ups and downs and gentle interactions with others. It is a good time to clear out routine chores that have piled up."
+ },
+ "印占·星宿九分·阻宿": {
+  "v1": "People you need may be away today, or your plans may keep getting stuck. Pushing harder won't help, so try another angle or work on something else first.",
+  "v2": "Moving new things forward may feel like walking into the wind today. Instead of forcing it, use the time to polish and patch up what you already have."
+ },
+ "印占·星宿九分·成宿": {
+  "v1": "Agreements to finalize or submissions you hand in tend to work out today. Follow through now on tasks you have left hanging.",
+  "v2": "Things tend to move crisply and show results today. Meeting key people or starting a small project may bring a quick, clear response."
+ },
+ "印占·星宿九分·杀宿": {
+  "v1": "Everything may feel draining with heavy resistance today. Push back big moves like signing contracts or moving house if you can, and stick to small daily tasks.",
+  "v2": "Energy tends to run low today, and it is easy to get stubborn. Avoid clashing head-on, skip major decisions, and wrap up work early to rest."
+ },
+ "印占·星宿九分·友宿": {
+  "v1": "If you hit a snag today, do not carry it alone. Ask in a friend or coworker chat, and someone is likely to lend a hand.",
+  "v2": "Friends and acquaintances tend to be especially helpful today. Catching up over a meal or making introductions can often save you half the effort."
+ },
+ "印占·星宿九分·挚友宿": {
+  "v1": "You may meet a supportive senior or reliable teammate today. If you are stuck, talk it over and you may find strong backing.",
+  "v2": "Support from others tends to be strong today. Beyond thoughtful friends, you may find someone willing to step up and back you at key moments."
+ },
+ "印占·月亮在本命月亮起第8宫": {
+  "v1": "Your focus may dip today, leaving you feeling heavy and overthinking things. Put big matters on hold for now and go to bed early tonight.",
+  "v2": "Your energy may feel low and your mood a bit bottled up today. Turn down extra social plans and leave yourself quiet time to unwind."
+ },
+ "印占·月亮在本命月亮起第12宫": {
+  "v1": "You may not feel like joining crowds today. Closing the door to listen to music, tidy up your room, or lie down early helps you recharge.",
+  "v2": "Social energy tends to be low today, and unexpected expenses may pop up. Quietly wrapping up your own tasks alone feels best."
+ },
+ "印占·月亮在本命月亮起第1宫": {
+  "v1": "You tend to feel full of energy today, eager to try new ideas right away, enjoying your meals, and walking with a brisk step.",
+  "v2": "Your spirits feel high today. Moving forward at your own pace, you come across as crisp, capable, and ready to get things done."
+ },
+ "印占·月亮在本命月亮起第3宫": {
+  "v1": "You tend to feel bold and active today. Running errands, talking with people, or clearing a backlog of messages comes with plenty of drive.",
+  "v2": "Both your energy and your words flow easily today. Calls you put off or drafts you avoided are great to knock out in one go."
+ },
+ "印占·月亮在本命月亮起第6宫": {
+  "v1": "You handle pressure well today. Tedious chores or tough rivals may actually fire up your focus and help you settle them in one clean sweep.",
+  "v2": "Stamina and follow-through tend to run high today. Cleaning up messy leftovers and solving work bottlenecks goes much faster than usual."
+ },
+ "印占·月亮在本命月亮起第7宫": {
+  "v1": "Today is a good time to get out and meet people. Meeting clients to discuss work or gathering with someone close feels lively and uplifting.",
+  "v2": "Social interactions flow easily today. Teaming up with a collaborator to handle tasks makes things move smoothly while keeping the mood warm."
+ },
+ "印占·月亮在本命月亮起第10宫": {
+  "v1": "Work focus tends to peak today. Meetings, project sprints, or syncing with your boss go well, and getting real tasks done feels deeply rewarding.",
+  "v2": "Your mind stays on what matters most today. With clear thinking and quick hands, it is a good time to push key work tasks forward."
+ },
+ "印占·月亮在本命月亮起第11宫": {
+  "v1": "Spirits and rapport run high today. Clicking right away with friends or seeing a small bit of extra income makes everything feel uplifting.",
+  "v2": "You may get the results you wanted today. Chatting in groups or sharing a meal with friends naturally gathers helpful resources and openings."
+ },
+ "印占·太阳走到月亮起吉位": {
+  "v1": "This month, people at work and in your circles tend to notice you. Solid results you deliver quietly often earn respect and a stronger standing.",
+  "v2": "Your presence and confidence tend to rise this month. If you have a solid proposal ready, it is a good time to put it forward."
+ },
+ "印占·火星走到月亮起吉位": {
+  "v1": "Your drive and nerve tend to be strong right now. Tough tasks or fitness goals you struggled with before are ready for a focused push.",
+  "v2": "You tend to act decisively without dragging your feet lately. In friendly competition or tight project timelines, you can often stay half a step ahead."
+ },
+ "印占·火星走到月亮起难位": {
+  "v1": "Irritation can build up quietly right now. Pause a beat before answering family or coworkers, and watch your step to avoid small bumps while working or walking.",
+  "v2": "Patience tends to run thin lately, making impulse reactions more likely. Skip stubborn arguments, and ease off before snapping in anger or slamming the brakes."
+ },
+ "印占·上升落月亮起第8宫": {
+  "v1": "Your thoughts may stall or wander for the next quarter hour. Hold off on signing contracts, transferring money, or sending harsh words until a little later.",
+  "v2": "Things feel shifting and your mind scattered at this moment. Hold off on nodding yes to big decisions until this brief stretch passes."
+ },
+ "印占·上升落月亮起第12宫": {
+  "v1": "These next fifteen minutes favor wrapping up over starting fresh. Filing papers on your desk or settling a bill works well; hold off on new setups.",
+  "v2": "This brief moment suits tying up loose ends and tidying up. If you are starting a new project or signing a contract, waiting fifteen minutes helps."
+ },
+ "印占·上升落月亮起1、5、9宫": {
+  "v1": "These next fifteen minutes bring a clean opening. If you need to send an important message, sign papers, or launch a plan, now is a good time.",
+  "v2": "This moment is well suited for a strong start. Taking that first step you have been planning now may make what follows flow more smoothly."
+ }
+}

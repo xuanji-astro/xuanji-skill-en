@@ -24,6 +24,7 @@ Ask for a report and you can receive:
 - A PDF when a supported local browser is available.
 - English chart labels, report prose, evidence notes, and follow-up prompts.
 - Annual, multi-system, Vedic, and Zi Wei report variants.
+- An interactive Life K-Line HTML chart combining BaZi, Zi Wei Dou Shu, Western, and Vedic astrology from decade cycles down to seconds, with bar-by-bar commentary.
 
 The reports omit raw birth date, time, and place by default, but still contain sensitive derived chart data. They are not anonymous.
 
@@ -44,6 +45,13 @@ A birth time caught between two Chinese hours is fine too: the skill tells you w
 <p>
 <img src="docs/assets/report-vedic.png" width="270" alt="Vedic chart report: the North Indian main chart with planet glyphs">
 </p>
+
+Want your whole life on one chart? Say “Draw my Life K-Line in English.” BaZi, Western, Vedic, and Zi Wei are combined into candles you can zoom from a decade down to a second. Tap a candle to see what that stretch brings for work, money, and love. You get one web page that opens offline. No predictions. Your days are still yours to live.
+
+Then keep going with **K-Line Diary**: tell your AI how today went, it logs the entry for you, and after a few days it writes a review. If this is all you want, there is a standalone version: [Life K-Line](https://github.com/xuanji-astro/xuanji-kline-en).
+
+<p><img src="docs/assets/kline.webp" width="560" alt="Life K-Line main page, one candle per year"></p>
+<p><img src="docs/assets/kline-diary.webp" width="560" alt="K-Line Diary review: how this stretch went"></p>
 
 Charts in these screenshots use fabricated birth data, not real people.
 
@@ -129,10 +137,11 @@ The package's source-license scope is documented in `docs/license-scope.md`. API
 Terms of Service: https://xuanji-astro.com/terms  
 Privacy Policy: https://xuanji-astro.com/privacy
 
-Current base version: 0.1.1, English edition 0.1.1-en.2.
+Current base version: 0.1.2, English edition 0.1.2-en.1.
 
 ## Release notes
 
+- **0.1.2-en.1**: catches up with Chinese 0.1.2. Adds **Life K-Line** and **K-Line Diary**. Say “Draw my Life K-Line in English” and the four systems are combined into candles scored 0–100 (50 is your own lifetime baseline), from a decade down to a second. Your AI writes the commentary for the thirty-odd candles that matter most, the program checks it line by line, and you get one web page that opens offline. The minute and second timeframes unlock after you calibrate your birth time on the website. K-Line Diary logs today, looks at tomorrow, and reviews a stretch; entries stay on your computer. Life K-Line is calculated on a separate server in the United States, so the skill asks for your consent once more before drawing.
 - **0.1.1-en.2**: the two AI guides now go by their English names, **Yora** (玥神) and **Belus** (司烬), in the README, the conversation, and report footers. Nothing else changes.
 - **0.1.1-en.1**: catches up with Chinese 0.1.1. **Birth-time rectification moved to the website** — when the birth time sits on a Chinese-hour boundary, the skill points you to the website's free Birth-time calibration and recalculates with the time you choose; local event-based scoring is retired (it performed no better than guessing on 206 public figures with documented birth times). **Overseas births**: write `City, State/Province, Country` and enter the local clock time as-is; the server resolves the birth-place time zone including local daylight saving, and the skill confirms the recognized place with you. **Strength calibration** also accepts rough periods and turning years, and reports unsettled cases as "for now, based on the chart". **New: Vedic compatibility** — the Indian 36-point Milan for two people, with past-life karma and birth animals, scored locally in conversation. Report footers and the conversation now point to the website where useful; trading and speculation answers end with "Your call, your responsibility." **Translation layer rebuilt**: earlier builds could print character-by-character renderings such as "Yue De Gui person"; every interface string now has a reviewed English phrase, Zi Wei star names stay distinct from BaZi terms, and missing translations are listed so the AI can supply them. Request examples now use the API's real field and enum values (`gender`; Chinese `relation` and `theme` values with English meanings).
 
